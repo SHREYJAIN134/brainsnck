@@ -78,6 +78,8 @@ did best (railway 3/3 since 2026-11-09, 1,368–3,417 views) but Shrey doesn't w
      ticket-dalal flat at 1,487, Waiting list 4,132. Median of 24 main reels ≥ 48 h ~1,140.
    - 2026-11-28: drs-review (fresh cricket DRS row, captain vs bowler) 1,327 in ~19 h: cricket with a fresh row works
      again. fake-discount flat at 160 (~40 h), a paisa flop. Median of 24 main reels ≥ 48 h 1,142.
+   - 2026-11-29: sim-binding (phone + scammer-abroad villain + new rule) only 201 at ~24 h: phone flops again (caller-name
+     141), even with a villain. drs-review flat at 1,335 (~43 h). Median of 25 main reels ≥ 48 h 1,128.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,
