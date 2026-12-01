@@ -82,6 +82,9 @@ did best (railway 3/3 since 2026-11-09, 1,368–3,417 views) but Shrey doesn't w
      141), even with a villain. drs-review flat at 1,335 (~43 h). Median of 25 main reels ≥ 48 h 1,128.
    - 2026-11-30: concussion-sub (fresh cricket news: helmet blows + the 2025 like-for-like row) 1,329 in ~29 h: cricket with
      fresh news holds (drs-review 1,339). sim-binding flat at 201 (~2 days), a phone flop. Median of 27 main reels ≥ 48 h 1,128.
+   - 2026-12-01: biscuit-gang (railway safety + drugging-gang villain, March case, no fresh news) only 338 at ~18 h, far behind
+     chain-pull (1,571 at 21 h) and ticket-dalal: an old case may be the gap. concussion-sub flat at 1,331 (~2 days). Median of
+     28 main reels ≥ 48 h ~1,145.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,
