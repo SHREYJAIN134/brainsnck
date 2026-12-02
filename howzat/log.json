@@ -534,5 +534,24 @@
     "permalink": "https://www.instagram.com/reel/DgZWlHwTufZ/",
     "youtube_url": "https://youtube.com/shorts/HrPLW1aB4QM",
     "note": "scheduled run (fired ~11:50 IST); cricket (new week: railway Mon, none of cricket yet; yesterday railway). Fresh: Christchurch Test drawn today after rain on Day 5 (India 150/1 chasing 418), series 0-0; WTC: win 12, draw 4, ranked by points %, India 50 -> 48.72 (4th), NZ 62.50. ElevenLabs: shreystudyonly@gmail.com was already signed in (settings email checked), Bunty already selected, Eleven v4; generated once (233 chars); site made 2 generations, Generation 1 used; credits 9,211 before (counter not updated right after; ~8,978 expected). First publish_video said 'Video is still processing' (not on IG after 3 min); second publish_video worked at ~12:11 IST (4 Zapier tasks). YouTube: switched ClipNest Studio -> How's That and back; Studio showed 'We're still checking your content', clicked Publish anyway; published ~12:14 IST."
+  },
+  {
+    "date": "2026-12-02",
+    "slug": "rac-fare",
+    "title": "Poora kiraya... phir bhi AADHI berth kyun?",
+    "pillar": "railway",
+    "angle": "booking (RAC: one berth, two people, full fare each)",
+    "bg": "#46588c",
+    "sources": [
+      "https://www.dtnext.in/news/national/only-rac-seat-not-full-berth-refund-partial-fare-says-par-panel",
+      "https://www.dnaindia.com/india/report-charging-full-fare-under-rac-not-justified-parliamentary-panel-recommends-partial-refunds-from-railways-3199476",
+      "https://www.theweek.in/news/india/2026/11/13/end-of-rac-in-trains-indian-railways-may-eliminate-shared-berth-booking.html"
+    ],
+    "video_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-02_1507_howzat-rac-fare.mp4",
+    "cover_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-02_1507_howzat-rac-fare.jpg",
+    "media_id": "18090735005305973",
+    "permalink": "https://www.instagram.com/reel/DgcQBNrS8lN/",
+    "youtube_url": "https://youtube.com/shorts/hFRK3vBOJV4",
+    "note": "scheduled run (fired ~14:52 IST, a day after its slot); railway (2nd of the week: Mon biscuit-gang; yesterday cricket; last railway angle safety -> booking). Fresh-ish: Parliament PAC report (Feb 2026, PTI) said full fare for RAC after charting is 'not justified', recommended a partial refund mechanism; The Week (13 Nov 2026, citing TOI) says Railways is reviewing RAC; no rule change yet. ElevenLabs: ClipNest account was signed in, signed out and signed in to shreystudyonly@gmail.com with Sign in with Google (window.open patch, Google opened as a tab in the group, no password typed), settings email checked; Voice was Adam, switched to Bunty from My voices, Eleven v4; generated once (260 chars); site made 2 generations, Generation 1 used; credits 8,978 before (counter not updated right after; ~8,718 expected). First publish_video said 'Video is still processing' (not on IG after 3 min); second publish_video worked at ~15:10 IST (4 Zapier tasks). YouTube: switched ClipNest Studio -> How's That and back; Studio still 'Checking', clicked Publish; published ~15:14 IST."
   }
 ]

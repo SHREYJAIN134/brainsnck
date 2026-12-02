@@ -85,6 +85,8 @@ did best (railway 3/3 since 2026-11-09, 1,368–3,417 views) but Shrey doesn't w
    - 2026-12-01: biscuit-gang (railway safety + drugging-gang villain, March case, no fresh news) only 338 at ~18 h, far behind
      chain-pull (1,571 at 21 h) and ticket-dalal: an old case may be the gap. concussion-sub flat at 1,331 (~2 days). Median of
      28 main reels ≥ 48 h ~1,145.
+   - 2026-12-02: wtc-draw (fresh cricket news + WTC % paradox) 1,345 in ~27 h: cricket with fresh news holds again. biscuit-gang
+     779 at ~45 h (up from 338, still half of chain-pull/ticket-dalal). Median of 29 main reels ≥ 48 h 1,128.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,
