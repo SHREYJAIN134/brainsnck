@@ -87,6 +87,9 @@ did best (railway 3/3 since 2026-11-09, 1,368–3,417 views) but Shrey doesn't w
      28 main reels ≥ 48 h ~1,145.
    - 2026-12-02: wtc-draw (fresh cricket news + WTC % paradox) 1,345 in ~27 h: cricket with fresh news holds again. biscuit-gang
      779 at ~45 h (up from 338, still half of chain-pull/ticket-dalal). Median of 29 main reels ≥ 48 h 1,128.
+   - 2026-12-07: rac-fare (railway booking, unfair system + Parliament panel, no human villain) only 528 at ~5 days, about a
+     third of the railway villain reels (chain-pull 1,580, ticket-dalal 1,499). biscuit-gang flat at 783, wtc-draw 1,347.
+     No reels logged 2026-12-03 to 12-06. Median of 31 main reels ≥ 48 h 1,129.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,
