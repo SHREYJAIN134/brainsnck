@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07 23:02 IST",
+  "checked": "2026-12-08 17:15 IST",
   "how": "views = number on each tile of instagram.com/howzat.tech/reels (Shrey's Chrome); likes/comments = Graph API media list via Zapier. The Zapier connection has no Insights permission (reach, watch time, shares, saves give error #10).",
   "reels": [
     {"date": "2026-10-31", "slug": "google-maps", "kind": "main", "views": 1129, "likes": 22, "comments": 0, "angle": "true viral story with a character (99 phones prank)", "conflict": true},
@@ -36,6 +36,7 @@
     {"date": "2026-11-30", "slug": "biscuit-gang", "kind": "main", "views": 783, "likes": 0, "comments": 0, "angle": "railway safety: true mini story (anjaan gives a sedative-laced biscuit on Malabar Express, phone/laptop/paise gone) + villain (drugging gang) + RPF CCTV/lodge-number chase + stakes (your things) + tip (no food from strangers, 139)", "conflict": true},
     {"date": "2026-12-01", "slug": "wtc-draw", "kind": "main", "views": 1347, "likes": 0, "comments": 0, "angle": "cricket rule from fresh news: rain ends India's 418 chase at 150/1, Christchurch Test drawn, series 0-0 + paradox (no loss, still a WTC loss) + WTC %: win 12, draw 4 = 33%, India 50 -> 48.72 + stakes (India's WTC final hopes)", "conflict": true},
     {"date": "2026-12-02", "slug": "rac-fare", "kind": "main", "views": 528, "likes": 0, "comments": 0, "angle": "railway booking: tum vs anjaan on one side-lower berth (RAC), both pay full fare + TTE gives a no-show's berth + fresh-ish news (Parliament PAC: full fare for RAC 'not justified', partial refund suggested; Railways reviewing RAC, Nov 2026) + stakes (your money, your night)", "conflict": true},
-    {"date": "2026-12-07", "slug": "wl-coach", "kind": "main", "views": 0, "likes": 0, "comments": 0, "angle": "railway rules: tum (CNF) vs 4 WL passengers on your berth + online WL auto-cancel + rule since May 2025 + stakes (Rs 440 fine + fare, deboarded at next station)", "conflict": true}
+    {"date": "2026-12-07", "slug": "wl-coach", "kind": "main", "views": 1324, "likes": 0, "comments": 0, "angle": "railway rules: tum (CNF) vs 4 WL passengers on your berth + online WL auto-cancel + rule since May 2025 + stakes (Rs 440 fine + fare, deboarded at next station)", "conflict": true},
+    {"date": "2026-12-08", "slug": "ipl-tax", "kind": "main", "views": 0, "likes": 0, "comments": 0, "angle": "cricket + paisa: IPL auction record (Pant Rs 27 cr) + taxman villain (~10% TDS, 30% slab + surcharge + cess = ~39%, ~10.5 cr to sarkar, ~16.5 cr in hand) + fresh news (IPL 2027 auction 16 Dec); same family as ipl-max-fee", "conflict": true}
   ]
 }
