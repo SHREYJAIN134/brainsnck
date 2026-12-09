@@ -990,5 +990,14 @@
     "angle": "catch rule",
     "score": 3,
     "why": "fresh idea 2026-12-08: SMAT Mumbai vs Punjab, Sukhdeep Singh's sliding catch of Shivam Dube ruled not out by the third umpire (BozokMedia, 4 Dec 2026, says new catching rules from 1 Oct need control of ball and body); passion 1 (domestic) + conflict 2 + news 1, minus 1: single low-quality source, verify with ICC/MCC text before use"
+  },
+  {
+    "n": 106,
+    "topic": "Khaana nahi khaya... phir bhi Vande Bharat me khaane ke paise?",
+    "hook": "Ghar ka paratha saath... phir bhi ticket me 240 ka KHAANA!",
+    "pillar": "railway",
+    "angle": "money",
+    "score": 7,
+    "why": "fresh idea 2026-12-10: Railway Board Commercial Circular 20/2026 (3 Dec 2026) made catering a default charge on 39 Vande Bharat trains ('No food' opt-out removed; CC lunch/dinner Rs 240, EC Rs 260), IRCTC reason: opt-out passengers asked for meals later; after public and MP criticism the opt-out was restored on 9 Dec (Deccan Herald, 10 Dec 2026; Business Standard and Onmanorama, 7 Dec 2026); passion 2 + villain 2 (forced charge, tum vs railway) + stakes 2 (your money) + news 1 | 2026-12-10 01:15 IST run (2026-12-09's slot): picked, script drafted in scripts/2026-12-10_vb-meal.json, NOT posted: Google asked for phone verification when signing in to shreystudyonly@gmail.com on ElevenLabs"
   }
 ]
