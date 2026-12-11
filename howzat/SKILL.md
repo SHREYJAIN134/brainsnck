@@ -95,6 +95,8 @@ did best (railway 3/3 since 2026-11-09, 1,368–3,417 views) but Shrey doesn't w
    - 2026-12-10: ipl-tax (cricket + paisa, taxman villain, no fresh on-field row) only 146 at ~32 h, a flop like umpires-call
      (148), though ipl-max-fee did 1,362: cricket works with a fresh row, not a money explainer. wl-coach flat at 1,330
      (~2.3 days). Median of 32 main reels ≥ 48 h ~1,146.
+   - 2026-12-11: vb-meal (railway money + fresh U-turn news, tum vs railway) 1,212 in ~40 h, level with the railway villain
+     reels; ipl-tax flat at 147, wl-coach 1,331. Median of 33 main reels ≥ 48 h 1,129.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,
