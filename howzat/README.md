@@ -1,8 +1,12 @@
 # Howzat Tech (@howzat.tech)
 
-Hinglish "ye kaise hota hai?" explainer reels, about 15–20 s, one a day.
-Topic mix since 2026-11-11: trains at most 2 reels a week (never 2 days in a row); other days cricket, scams,
-paisa, phone/apps and more, always with a story or villain. See SKILL.md section 1.
+Hinglish explainer reels, about 15–22 s, one a day.
+Niche since 2026-12-13: scroll-stopping money + business concepts only (pillars `paisa` and `business`), always
+with a story, trick or villain. Animated with the Lemo-Opuscar skill in a Sketch & Board style, switching style by
+content (One-line, Whiteboard, Chalkboard, Sketchnote, Stick-figure, Tablet Sketch, Marker on Paper). See SKILL.md
+sections 1 and 5. (Before: trains, cricket, scams, phone and more, in the soft flat canvas engine.)
+
+- `films/<slug>/`: Lemo-Opuscar film source per reel (since 2026-12-13); `films/min-due/` is the first one.
 
 - `topics.json`: topic bank (30 ideas with hooks).
 - `scripts/`: voice scripts with ElevenLabs audio tags (voice: Bunty, model Eleven v4).

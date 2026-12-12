@@ -1039,5 +1039,32 @@
     "leads": [
       "https://www.bozokmedia.com/en/business/2026/12/01/sbi-credit-card-rule-change-new-charges-on-transportation-and-fuel-transactions-effective-now-453987/"
     ]
+  },
+  {
+    "n": 110,
+    "topic": "Credit card ka 'minimum due' trap: 2,500 bharo, karz wahi ka wahi?",
+    "hook": "Bill aaya 50 HAZAAR... bank bola, bas 2,500 bhar do!",
+    "pillar": "paisa",
+    "angle": "credit card minimum amount due trap",
+    "score": 5,
+    "why": "fresh idea 2026-12-13 (niche change to money + business): mass relevance 1 (card users) + villain 2 (the friendly minimum due) + stakes 2 (36-42% interest from the purchase day; Zerodha Varsity: ~27k paid in a year, debt down only ~10k) + news 0; tied with no-cost EMI (5), picked for its graph story",
+    "leads": [
+      "https://zerodha.com/z-connect/varsity/you-need-10-years-if-you-pay-just-the-minimum-due-on-credit-cards",
+      "https://www.outlookmoney.com/banking/minimum-amount-due-trap-why-credit-card-users-should-pay-bills-in-full"
+    ],
+    "status": "posted"
+  },
+  {
+    "n": 111,
+    "topic": "'No Cost EMI' sach me free hai?",
+    "hook": "Phone pe 'No Cost EMI'... par bill me GST aur processing fee kahan se aayi?",
+    "pillar": "paisa",
+    "angle": "no-cost EMI hidden cost",
+    "score": 5,
+    "why": "fresh idea 2026-12-13: mass relevance 2 (sale-season EMI buys) + trick 2 (interest hidden as a discount, 18% GST on interest + processing fee) + stakes 1 + news 0; verify with Business Today (Dec 2025) and Zerodha Varsity before writing",
+    "leads": [
+      "https://www.businesstoday.in/personal-finance/banking/story/no-cost-emi-popular-available-but-misunderstood-expert-busts-myths-hidden-charges-risks-505406-2025-12-06",
+      "https://zerodhavarsity.substack.com/p/the-actual-cost-of-no-cost-emi"
+    ]
   }
 ]

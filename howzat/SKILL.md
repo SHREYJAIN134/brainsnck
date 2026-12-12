@@ -1,11 +1,12 @@
 # Howzat Tech daily reel
 
-Make one Hinglish "ye kaise hota hai?" explainer reel (15–20 s) and post it on Instagram @howzat.tech and on
-YouTube Shorts (channel How's That, @HowsThat-c9o; section 8b).
+Make one Hinglish explainer reel (15–22 s) on a **scroll-stopping money or business concept** and post it on
+Instagram @howzat.tech and on YouTube Shorts (channel How's That, @HowsThat-c9o; section 8b).
 Owner: Shrey Jain. Talk to him in Hinglish (Hindi in Roman script), short and simple.
-Reel 1 (Google Maps traffic, `scripts/2026-10-31_google-maps.json`, engine files in `engine/`) is the
-reference for quality and pacing (the look is now the soft flat theme in section 5). Reels are now short (15–20 s) so the free ElevenLabs credits last a
-reel a day: about 320 credits per reel, 10,000 a month.
+**Since 2026-12-13 (Shrey):** the niche is money + business only (section 1), and every reel is animated with the
+Lemo-Opuscar skill in a **Sketch & Board** style, switching style by content (section 5). The first reel of this
+kind (credit card minimum due, One-line Drawing) is in `films/min-due/` and is the reference for the new pipeline.
+Reels are short so the free ElevenLabs credits last a reel a day: about 300 credits per reel, 10,000 a month.
 
 ## 0. Setup (fresh container)
 - `cd howzat/engine && npm i @fontsource/poppins @fontsource/jetbrains-mono`
@@ -13,25 +14,27 @@ reel a day: about 320 credits per reel, 10,000 a month.
 - Kokoro model (reference voice only) into `howzat/engine/models/` (do not commit):
   `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx` and `voices-v1.0.bin`.
 - Chromium + Playwright are pre-installed; ffmpeg is available.
+- Lemo-Opuscar (section 5): load the `lemo-opuscar` skill; run its `setup.sh` (library → `~/lemo-opuscar`) and start
+  `setup.sh deps` (core tier, a few minutes) in the background right at the start of the run. Fonts a style names come
+  from google/fonts pinned in that style's demo `tools/fonts.sh` (the plain github.com/raw URL gives 403 here).
 
 ## 1. Topic
 First check `log.json`: if it already has an entry for today's India date (Asia/Kolkata), a reel is already up
 today, so do nothing else and stop without messaging Shrey. Exception (2026-11-19): if that entry's `note`
 says it was the previous day's reel posted after midnight, today still needs its own reel, so carry on.
 
-**Topic mix: trains at most 2 a week (Shrey, 2026-11-11; replaces the train-only niche of 2026-11-09).** Trains
-did best (railway 3/3 since 2026-11-09, 1,368–3,417 views) but Shrey doesn't want a train-only page. So:
-- `"pillar": "railway"` at most 2 reels per Monday–Sunday week (India date) and never on 2 days in a row. Count
-  them with the `pillar` field in `log.json`. (The week of 2026-11-09 already had 3, so no train reel before
-  Monday 2026-11-16.)
-- All other days: the best-scoring non-railway topic from any pillar: cricket (Hawk-Eye 1,597; aim for one
-  cricket reel a week), scams/safety, paisa/prices, phone/WhatsApp/apps, travel, city life. Same data rule as
-  below: it needs conflict or a mini story plus the viewer's own stakes; a neutral "how X works" lost 10×.
-- Never the same `pillar` as yesterday.
-- The "tum vs someone" mini story format works for every pillar (tum WL 12 vs dost WL 90, tum upper vs aunty
-  lower). Railway reels end "Aise aur railway raaz... follow karo!" with `#railwayraaz`, and within railway
-  don't repeat the last railway `angle` (booking, money, delays, rules, safety, tech). Other reels end
-  "Aise aur raaz ke liye... follow karo!".
+**Niche: money + business concepts only (Shrey, 2026-12-13; replaces the topic mix of 2026-11-11).** Every reel is
+a scroll-stopping concept about money or business, with `"pillar"` either:
+- `paisa`: the viewer's own money: credit cards, loans, EMI ("no cost EMI"), UPI, bank charges, fees, tax, insurance,
+  savings traps, inflation, scams that take money. Explain how it works and what it costs; never advise what to buy,
+  sell or invest in (say "ye financial advice nahi" in the caption).
+- `business`: how companies make money and trick, price or grow: pricing psychology (decoy, ₹99, shrinkflation),
+  dark patterns, platform fees, business models (how an app or brand earns), deals, auctions, startup economics.
+No more railway, cricket, phone or city topics unless the reel's concept itself is money or business (IPL auction
+economics: yes; a DRS row: no). Never the same `angle` as yesterday, and alternate `paisa` and `business` when the
+scores are close. The "tum vs someone" mini story still works (tum vs bank, tum vs the app, tum vs dost).
+Endings (at most 6 words): `paisa` "Paise ke aise raaz... follow karo!", `business` "Business ke aise raaz... follow
+karo!". In `topics.json`, topics outside these two pillars are out of the niche: don't score or pick them.
 
 **Data first, never random (Shrey's rule, 2026-11-07).** Pick the topic from what got the most reach:
 1. Refresh the numbers: in Shrey's Chrome open `https://www.instagram.com/howzat.tech/reels/` in a new MCP tab, run
@@ -97,14 +100,19 @@ did best (railway 3/3 since 2026-11-09, 1,368–3,417 views) but Shrey doesn't w
      (~2.3 days). Median of 32 main reels ≥ 48 h ~1,146.
    - 2026-12-11: vb-meal (railway money + fresh U-turn news, tum vs railway) 1,212 in ~40 h, level with the railway villain
      reels; ipl-tax flat at 147, wl-coach 1,331. Median of 33 main reels ≥ 48 h 1,129.
+   - 2026-12-13 (niche change to money + business): money reels so far: a villain + the viewer's own stakes won
+     (ola-tip 1,322, cab surge 1,208, ipl-max-fee 1,362, vb-meal 1,212); a money explainer with no story flopped
+     (fake-discount 163, ipl-tax 147, flight fare 497). hidden-fee posted 01:30 IST; min-due (first Lemo-Opuscar
+     reel, One-line Drawing) 03:45 IST. Compare the new look against these once they are 48 h old.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,
      ticket, time, safety).
-4. Score every topic in `topics.json` without `"status": "posted"`, plus 2–3 fresh ideas from today's news (web
-   search): passion 0–2 + conflict/story 0–2 + viewer's stakes 0–2 + fresh news angle 0–1, minus 2 for a
-   neutral "how X works". Write `score` and a one-line `why` on each. Pick the highest score that the topic mix
-   rule above allows (fresh ideas can be from any pillar). Check `log.json` so no topic repeats.
+4. Score every `paisa`/`business` topic in `topics.json` without `"status": "posted"`, plus 2–3 fresh money or
+   business ideas from today's news (web search): mass relevance 0–2 (how many viewers live this money moment) +
+   conflict/story 0–2 (a villain, a trick, a trap, a true case) + viewer's stakes 0–2 + fresh news angle 0–1, minus
+   2 for a neutral "how X works". Write `score` and a one-line `why` on each. Pick the highest score that the niche
+   rule above allows. Check `log.json` so no topic repeats.
 5. Line 1 of the script is a scene with tension or a character (like the 3 winners), never a bare number or
    an app name.
 
@@ -118,8 +126,9 @@ religion, medical or financial advice.
 Write `scripts/<YYYY-MM-DD>_<slug>.json` like the reference: `title`, `lines` (6–8 lines, 35–45 spoken words
 total; the whole typed text, tags and spaces included, must be at most 270 characters: count it), and `caption`, `hashtags`, `sources`, `cover` (2–3 short title lines, one punchy word for the pill).
 - Lines: Hinglish, short, punchy; hook in line 1 (a surprising fact or mini story), 2–3 steps, a quick payoff,
-  and a short last line asking people to follow for more (at most 6 words, must contain "follow"), e.g.
-  "Aise aur raaz ke liye... follow karo!". Shrey's rule (2026-11-05): no more "Ye reel dost ko bhejo" endings.
+  and a short last line asking people to follow for more (at most 6 words, must contain "follow"): the niche
+  ending from section 1. Shrey's rule (2026-11-05): no more "Ye reel dost ko bhejo" endings.
+- Also add `"style"` (the Lemo-Opuscar style used, section 5) to the script JSON.
 - ElevenLabs tags in English brackets (they cost credits too), at most 2 in the whole script: [curious], [excited], [whispers], [mischievously],
   [laughs], [sarcastic]. "..." for pauses, CAPS for one stressed word.
 - Also write `engine/script_<slug>.py` with `LINES` in the format of `engine/script_maps.py`: per line
@@ -171,7 +180,39 @@ Zapier ElevenLabs `text_to_speech` with voice_id `FZkK3TvQ0pjyDmT8fzIW`, model `
    sit on the pauses; fix any obviously wrong boundary by hand (nearest pause).
 3. `ffmpeg -i <bunty.mp3> -ac 1 -ar 44100 -af loudnorm=I=-16:TP=-1.5:LRA=11 <work>/voice.wav`
 
-## 5. Animation
+## 5. Animation: Lemo-Opuscar, Sketch & Board (Shrey, 2026-12-13)
+Every reel is made with the **lemo-opuscar** skill (load it with the Skill tool; it fetches the library to
+`~/lemo-opuscar`, `LIB=` in its output) in one of the 7 **Sketch & Board** styles:
+One-line Drawing (`one-line`), Whiteboard Explainer (`whiteboard`), Chalkboard (`chalkboard`), Sketchnote
+(`sketchnote`), Stick-figure Explainer (`stick-explainer`), Tablet Sketch Explainer (`ipad-sketch`), Marker on
+Paper (`marker-paper`).
+- **Switch styles by content; never stick to one** (Shrey: "keep switching according to the content"). Pick the style
+  whose native moves fit the concept (a number worked out → Marker on Paper or Chalkboard; a "tum vs company" story →
+  Stick-figure; a process or business model → Whiteboard or Sketchnote; a single trap or a graph → One-line;
+  a product or object → Tablet Sketch). Never the same style as the previous reel (`style` in `log.json`); prefer
+  one not used in the last 3 reels. If two fit equally, pick at random.
+- Follow the library: `AGENTS.md` (Workflow), the style's `STYLE.md` (fixed), `DIRECTOR.md`, `TECHNIQUE.md`. Skip the
+  brief questions (the brief is this file): language Hinglish, voice = the Bunty mp3 (no TTS), no storyboard.
+  Write `TREATMENT.md` first, only then read the style's `DEMO.md`/demo code (`setup.sh demo <slug>`) for techniques.
+  Never copy the demo's story or shots.
+- Project folder: `films/<slug>/` in this repo (commit the source, `TREATMENT.md`, `CREDITS`, `build.sh`; never `out/`
+  or `bunty*.wav`). `films/min-due/` shows the whole pipeline: an engine adapted from the style demo, `story.js` with
+  the voice lines and chunk times, `drawing.js`, `shots.js`, `subs.js`, `mix.py`, a `?cover=1` mode for the cover.
+- Format: 1080×1920, 30 fps (`--size 1080x1920 --fps 30` on every render tool), length = voice + ~1.4 s.
+  Keep important things between y 300 and y 1420; Hinglish captions in the style's own type at y ~1500–1600,
+  written on chunk by chunk from the section 4 timings, one spoken line at a time (old line gone before the next).
+- Numbers on screen as the style writes them (labels on the drawing); one accent colour where the style allows.
+- Ending: the follow call in the style's own grammar: `@howzat.tech` written on and a follow box/button that gets
+  ticked or tapped on the caption chunk containing "follow". No `theme.js` profile card any more.
+- Look check before rendering: render the whole picture and a contact sheet of key moments with `still.mjs`, fix
+  framing, overlaps and caption clashes, then render once with `video.mjs`. Original drawings only: no brand logos,
+  no real people.
+- 2 CPUs here: a 22 s reel renders in about 1.5 min with `--workers 2`.
+
+The old soft-flat canvas engine (`engine/theme.js`, `<slug>.js` scene files) is no longer used for new reels;
+`engine/gen_voice.py` and `engine/align.py` are still used for the caption timings (section 4).
+
+### Old engine (before 2026-12-13, kept for reference)
 Work in a copy of `engine/` (`<work>/`, link `node_modules`, put `timings.js` and `voice.wav` there).
 - `theme.js` is the look, "soft flat": one plain, soft background colour, soft flat accents (`C.yel`, `C.pink`,
   `C.cyan`, `C.grn`, `C.org`, `C.red`), dark navy cards (`C.box`), ink outlines (`INK`) and hard offset shadows
@@ -201,7 +242,14 @@ Work in a copy of `engine/` (`<work>/`, link `node_modules`, put `timings.js` an
   overlaps, then render once: duration = `TL.dur + 0.9 + 1.6` → `python3 render.py render <dur>`.
 
 ## 6. Sound
-Copy `mix_maps.py`, replace its `ev` list with this reel's events (whoosh on scene changes, pop on chips, ding on a
+**Since 2026-12-13:** score and foley follow the chosen style's sound palette (`STYLE.md` §7, DIRECTOR.md §6): the
+style's own instrument(s), action sounds from the page's `window.EV` (`events.mjs`), real silences on stops; music
+ducks ~5 dB under Bunty. Voice must sit about 14 dB above the bed (print it, as `films/min-due/mix.py` does).
+Master to −14 LUFS with a two-pass ffmpeg `loudnorm` (`core/render/mux.sh` wants ffmpeg 7; this container has 6), and
+add `-shortest` when muxing. Example: `films/min-due/mix.py` (pen-on-paper from pen speed, Karplus-Strong plucks
+on the drawing's corners, no library downloads needed).
+
+Old engine (before 2026-12-13): copy `mix_maps.py`, replace its `ev` list with this reel's events (whoosh on scene changes, pop on chips, ding on a
 correct/tick moment, alert + thud on a big reveal, msg sounds in chat scenes), keep the beat and ducking.
 `python3 mix_<slug>.py <dur>`, then
 `ffmpeg -i out/video.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart out/final.mp4`.
@@ -210,9 +258,9 @@ least t0 + 0.95): whoosh at t0 − 0.25, pop at t0 + 0.1 and t0 + 0.45, click + 
 Check: the voice must be clearly louder than the background (about 14 dB, as in reel 1).
 
 ## 7. Cover
-1080×1920 JPEG in the same soft flat style: the reel's plain background colour, one key visual from the reel,
-and the `cover` title (white lines with a thick ink outline, one flat yellow pill line with ink outline and hard
-shadow, a solid orange tag). No glow, no gradients, no dimming. Keep the title between y 600 and y 1300.
+1080×1920 JPEG drawn by the film's own page (a `?cover=1` mode) in the reel's Sketch & Board style: the key picture
+of the reel and the `cover` title in the style's type (2 short hook lines + one accent word, e.g. "TRAP!"). Keep the
+title between y 600 and y 1300. (Before 2026-12-13: soft flat style with white outlined lines and a yellow pill.)
 Then put the cover on the very first frame of the video (Instagram uses frame 0 as the cover when no
 `cover_url` is sent, which is the case with the one-call publish in section 8):
 `ffmpeg -i out/final.mp4 -i <cover>.jpg -filter_complex "[0:v][1:v]overlay=enable='eq(n,0)'[v]" -map "[v]" -map 0:a -c:v libx264 -crf 18 -pix_fmt yuv420p -r 30 -c:a copy -movflags +faststart out/post.mp4`
@@ -299,7 +347,8 @@ tasks):
 
 ## 9. Log and report
 Mark the topic `"status": "posted"` in `topics.json`, append to `log.json` (`date`, `slug`, `title`, `pillar`,
-`bg`, `sources`, `video_url`, `cover_url`, `permalink`, `youtube_url`), commit the script, scene file and logs, push to `main`. The BrainSnck task pushes to the same repo, so if a push
+`angle`, `style` (the Lemo-Opuscar style slug), `sources`, `video_url`, `cover_url`, `permalink`, `youtube_url`),
+commit the script, the `films/<slug>/` source and logs, push to `main`. The BrainSnck task pushes to the same repo, so if a push
 is rejected, `git fetch` + `git rebase` and push again (never `--force`).
 Send Shrey one short Hinglish message: the reel title, the Instagram link, the YouTube Shorts link and the
 ElevenLabs credits left. If

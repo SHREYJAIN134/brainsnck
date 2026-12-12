@@ -1,0 +1,18 @@
+"Bill 50 HAZAAR... bas 2,500 bhar do?" — Howzat Tech reel (@howzat.tech), 2026-12-13
+Style: One-line Drawing (Sketch & Board), directed with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).
+The line engine (geom.js, ink.js, paper.js, cam.js, hands.js) is adapted from that style's open demo source.
+
+Everything visual is drawn by code in this folder (one continuous SVG-sampled path, Canvas2D ink renderer, procedural paper).
+No logos, no real people; the card and the bank are generic drawings.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/):
+  Caveat — Impallari Type (github.com/google/fonts/tree/main/ofl/caveat)
+  Sacramento — Astigmatic (github.com/google/fonts/tree/main/ofl/sacramento)
+
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (free plan; credit "Voice: elevenlabs.io" in the caption).
+Caption timings: Kokoro TTS reference (Apache-2.0, voice hm_omega) aligned onto the voice with DTW (howzat/engine/align.py).
+Music: original solo line, synthesised in mix.py (Karplus-Strong plucked string). Sound effects synthesised in mix.py
+(pen on paper from the pen-speed track, ink blot swells, room tone).
+
+Facts (see ../../scripts/2026-12-13_min-due.json): Zerodha Varsity (16 Jul 2024), Outlook Money (9 Apr 2025),
+Business Standard (31 Jul 2025). The year graph is an illustration of Zerodha Varsity's worked example.

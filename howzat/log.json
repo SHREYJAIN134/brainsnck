@@ -628,5 +628,24 @@
     "permalink": "https://www.instagram.com/reel/Dg3GdEAS4XI/",
     "youtube_url": "https://youtube.com/shorts/2wvnfAyAkcA",
     "note": "previous day's reel posted after midnight: this was 2026-12-12's scheduled run (slot 17:10 IST, fired 01:20 IST on 2026-12-13), so 2026-12-13 still needs its own reel. Posted the reel made on 2026-12-11 (never published: computer went offline mid-run), already hosted on the media branch with its Bunty voice, so no new ElevenLabs generation today (ElevenLabs was signed in as clipneststudio.in, left as is since nothing was generated). Paisa (railway already 2 this week; last reel 12-10 railway). Views refresh: no change since 12-11. First publish_video said 'Video is still processing' (not on IG after 3 min); second publish_video worked at ~01:30 IST (4 Zapier tasks). YouTube: switched The all rounders -> How's That and back; waited for checks (no issues), published ~01:37 IST."
+  },
+  {
+    "date": "2026-12-13",
+    "slug": "min-due",
+    "title": "Bill 50 HAZAAR... bas 2,500 bhar do?",
+    "pillar": "paisa",
+    "angle": "credit card minimum amount due trap",
+    "style": "one-line",
+    "sources": [
+      "https://zerodha.com/z-connect/varsity/you-need-10-years-if-you-pay-just-the-minimum-due-on-credit-cards",
+      "https://www.outlookmoney.com/banking/minimum-amount-due-trap-why-credit-card-users-should-pay-bills-in-full",
+      "https://www.business-standard.com/finance/personal-finance/paying-only-minimum-due-on-your-credit-card-you-could-be-in-a-debt-trap-125073101745_1.html"
+    ],
+    "video_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-13_0337_howzat-min-due.mp4",
+    "cover_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-13_0337_howzat-min-due.jpg",
+    "media_id": "18077448572781030",
+    "permalink": "https://www.instagram.com/reel/Dg3VxT6RwtR/",
+    "youtube_url": "https://youtube.com/shorts/oHg0xHKHYUQ",
+    "note": "today's own reel (2026-12-13), made on Shrey's live request: first reel of the new niche (money + business) and the first made with Lemo-Opuscar (Sketch & Board, style picked at random: One-line Drawing; source in films/min-due/). ElevenLabs: clipneststudio.in was signed in, signed out, Sign in with Google to shreystudyonly@gmail.com (no prompt), settings email checked; voice was Adam, switched to Bunty from My voices, Eleven v4; generated once (258 chars); credits 7,657 before, 7,399 after. First publish_video said 'Video is still processing' (not on IG after 3 min); second publish_video worked at ~03:45 IST (4 Zapier tasks). YouTube: switched The all rounders -> How's That and back; checks complete, published ~03:52 IST."
   }
 ]
