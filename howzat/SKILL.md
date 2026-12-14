@@ -104,6 +104,8 @@ karo!". In `topics.json`, topics outside these two pillars are out of the niche:
      (ola-tip 1,322, cab surge 1,208, ipl-max-fee 1,362, vb-meal 1,212); a money explainer with no story flopped
      (fake-discount 163, ipl-tax 147, flight fare 497). hidden-fee posted 01:30 IST; min-due (first Lemo-Opuscar
      reel, One-line Drawing) 03:45 IST. Compare the new look against these once they are 48 h old.
+   - 2026-12-14: the two 2026-12-13 money reels are low early: hidden-fee 129 (~13 h), min-due 161 (~10.5 h, first
+     Lemo-Opuscar look). Too early to judge (< 48 h); shrinkflation (business, Tablet Sketch) posted 14:47 IST.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,

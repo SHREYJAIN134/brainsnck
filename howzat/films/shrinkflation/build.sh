@@ -1,0 +1,31 @@
+#!/bin/sh
+# Rebuild the reel: fonts + glyphs → events → picture (1080x1920, 30 fps) → cover → mix → mux at −14 LUFS → cover on frame 0.
+# Needs the Lemo-Opuscar library (core tier) at $LIB and the Bunty voice in bunty.mp3 (ElevenLabs website, one take).
+set -e
+LIB=${LIB:-$HOME/lemo-opuscar}; export LIB
+HERE=$(cd "$(dirname "$0")" && pwd)
+PY="$LIB/.venv/bin/python"
+GF=https://raw.githubusercontent.com/google/fonts/86aced91de05cd4f96a06838124cca45be337b2b
+mkdir -p "$HERE/fonts" "$HERE/out"
+if [ ! -s "$HERE/fonts/Caveat-Bold.ttf" ]; then
+  T=$(mktemp -d); curl -fsSL -g -o "$T/Caveat.ttf" "$GF/ofl/caveat/Caveat[wght].ttf"
+  "$PY" -m fontTools.varLib.instancer "$T/Caveat.ttf" wght=700 -o "$HERE/fonts/Caveat-Bold.ttf" -q
+  "$PY" -m fontTools.varLib.instancer "$T/Caveat.ttf" wght=500 -o "$HERE/fonts/Caveat-Medium.ttf" -q
+fi
+(cd "$HERE" && python3 tools/assemble.py)
+[ -s "$HERE/glyphs.json" ] || (cd "$HERE" && "$PY" tools/skeleton.py)
+cd "$LIB"
+node core/render/events.mjs "$HERE" --size 1080x1920
+node core/render/video.mjs "$HERE" --fps 30 --workers 2 --size 1080x1920 --out "$HERE/out/video.mp4"
+node core/render/still.mjs "$HERE" 0 --size 1080x1920 --q 'cover=1' --out "$HERE/out" --prefix cover_
+cd "$HERE"
+ffmpeg -v error -y -i bunty.mp3 -ac 1 -ar 48000 out/bunty48.wav
+"$PY" mix.py
+MI=$(ffmpeg -hide_banner -i out/mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/{/,/}/p' |
+  python3 -c "import json,sys; d=json.load(sys.stdin); print(f\"measured_I={d['input_i']}:measured_TP={d['input_tp']}:measured_LRA={d['input_lra']}:measured_thresh={d['input_thresh']}:offset={d['target_offset']}\")")
+ffmpeg -v error -y -i out/video.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11:$MI:linear=true" \
+  -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart out/final.mp4
+cp out/cover_0.jpg out/cover.jpg
+ffmpeg -v error -y -i out/final.mp4 -i out/cover.jpg -filter_complex "[0:v][1:v]overlay=enable='eq(n,0)'[v]" -map "[v]" -map 0:a \
+  -c:v libx264 -crf 18 -pix_fmt yuv420p -r 30 -c:a copy -movflags +faststart out/post.mp4
+echo "done: out/post.mp4 + out/cover.jpg"

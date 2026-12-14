@@ -1,0 +1,20 @@
+"Daam wahi 5 rupaye... par maal KAM?" — Howzat Tech reel (@howzat.tech), 2026-12-14
+Style: Tablet Sketch Explainer (Sketch & Board), directed with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).
+The page engine (pencil brush, colour blocks, stroke-by-stroke lettering, occlusion, composite, camera, stylus) and the
+pencil foley recipe are adapted from that style's open demo source; tools/skeleton.py is the demo's glyph-skeleton tool.
+
+Everything visual is drawn by code in this folder (index.html, built from src/). No logos, no brands, no real people:
+the packet is a generic pillow bag lettered "CHIPS"; the customers are tiny pencil stick figures.
+
+Fonts (SIL Open Font License 1.1, licence text in fonts/):
+  Caveat (Bold and Medium instances of the variable font) — Impallari Type (github.com/google/fonts/tree/main/ofl/caveat)
+
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (free plan; credit "Voice: elevenlabs.io" in the caption).
+Caption timings: Kokoro TTS reference (Apache-2.0, voice hm_omega) aligned onto the voice with DTW (howzat/engine/align.py),
+then set by hand on Bunty's pauses.
+Music: original, synthesised in mix.py (Karplus-Strong nylon guitar, a sine-partial mallet, a noise shaker). Sound effects
+synthesised in mix.py and the library's core/audio/sfx.py (pencil on paper from the page's marks, paper rip, scissors, room tone).
+
+Facts (see ../../scripts/2026-12-14_shrinkflation.json): Outlook Business (20 Oct 2026: a ₹5 chips pack ~17 g → 8 g over time;
+₹5 can't easily move to ₹6; Britannia ₹5/₹10 packs 60–65% of sales), Business Today (29 Nov 2026: FMCG pack-size changes;
+the 100 g → 90 g soap example). The bars and the packet levels illustrate the 17 g → 8 g figure; "2×" = ₹5/8 g vs ₹5/17 g.

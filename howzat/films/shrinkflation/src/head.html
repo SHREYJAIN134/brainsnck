@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Daam wahi 5 rupaye... par maal KAM?</title>
+<style>
+@font-face{font-family:CB;src:url(fonts/Caveat-Bold.ttf);font-display:block}
+@font-face{font-family:CM;src:url(fonts/Caveat-Medium.ttf);font-display:block}
+html,body{margin:0;background:#f3eadb;overflow:hidden}
+canvas{display:block}
+</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Howzat Tech reel "Daam wahi 5 rupaye... par maal KAM?" (shrinkflation), Tablet Sketch Explainer (Lemo-Opuscar), 1080×1920.
+// One pencil page: a chips packet drawn line first, coloured second; the chips block is cut and re-registered lower while
+// the ₹5 tag never changes. Engine (pencil brush, colour blocks, lettering, occlusion, cache, composite, camera, stylus)
+// adapted from the library's ipad-sketch demo source. Every frame renders on its own (finished marks cached for speed).
+// ?cover=1 draws the cover (frame-0 image); ?clean=1 hides the stylus and subtitles.
+const W = 1080, H = 1920, FPS = 30, FULL = 20.0;
+const QS = new URLSearchParams(location.search);
+const FROM = +(QS.get('from') ?? 0), TO = +(QS.get('to') ?? FULL), CLEAN = QS.get('clean') === '1', COVER = QS.get('cover') === '1';
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+
+// ---------- canvas domain (world units = screen pixels when the whole page is seen) and buffer resolution ----------
+const X0 = -70, Y0 = -70, DW = 1220, DH = 2060, S = 1.8;
+const BW = Math.round(DW * S), BH = Math.round(DH * S);
+const PX = x => (x - X0) * S, PY = y => (y - Y0) * S;
+
+// ---------- palette ----------
+const C = {
+  paper: '#f3eadb', graphite: '#43362e', light: '#a8998a', coral: '#dc6a4c', mustard: '#f1c04f',
+  chips: '#e8b04b', chipsDk: '#c98a2e', bag: '#8db4d6', bagDk: '#6c93b8', sage: '#a9c79a', teal: '#79ada5', steel: '#cfc8bd'
+};
