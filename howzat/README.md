@@ -3,8 +3,8 @@
 Hinglish explainer reels, about 15–22 s, one a day.
 Niche since 2026-12-13: scroll-stopping money + business concepts only (pillars `paisa` and `business`), always
 with a story, trick or villain. Animated with the Lemo-Opuscar skill in a Sketch & Board style, switching style by
-content (One-line, Whiteboard, Chalkboard, Sketchnote, Stick-figure, Tablet Sketch, Marker on Paper). See SKILL.md
-sections 1 and 5. (Before: trains, cricket, scams, phone and more, in the soft flat canvas engine.)
+content (Whiteboard, Chalkboard, Sketchnote, Stick-figure, Tablet Sketch, Marker on Paper; never One-line Drawing,
+Shrey 2026-12-16). See SKILL.md sections 1 and 5. (Before: trains, cricket, scams, phone and more, in the soft flat canvas engine.)
 
 - `films/<slug>/`: Lemo-Opuscar film source per reel (since 2026-12-13); `films/min-due/` is the first one.
 

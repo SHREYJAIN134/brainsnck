@@ -5,7 +5,8 @@ Instagram @howzat.tech and on YouTube Shorts (channel How's That, @HowsThat-c9o;
 Owner: Shrey Jain. Talk to him in Hinglish (Hindi in Roman script), short and simple.
 **Since 2026-12-13 (Shrey):** the niche is money + business only (section 1), and every reel is animated with the
 Lemo-Opuscar skill in a **Sketch & Board** style, switching style by content (section 5). The first reel of this
-kind (credit card minimum due, One-line Drawing) is in `films/min-due/` and is the reference for the new pipeline.
+kind (credit card minimum due) is in `films/min-due/` and is the reference for the pipeline, not for the look: its
+One-line Drawing style is never used again (Shrey, 2026-12-16).
 Reels are short so the free ElevenLabs credits last a reel a day: about 300 credits per reel, 10,000 a month.
 
 ## 0. Setup (fresh container)
@@ -190,14 +191,15 @@ Zapier ElevenLabs `text_to_speech` with voice_id `FZkK3TvQ0pjyDmT8fzIW`, model `
 
 ## 5. Animation: Lemo-Opuscar, Sketch & Board (Shrey, 2026-12-13)
 Every reel is made with the **lemo-opuscar** skill (load it with the Skill tool; it fetches the library to
-`~/lemo-opuscar`, `LIB=` in its output) in one of the 7 **Sketch & Board** styles:
-One-line Drawing (`one-line`), Whiteboard Explainer (`whiteboard`), Chalkboard (`chalkboard`), Sketchnote
-(`sketchnote`), Stick-figure Explainer (`stick-explainer`), Tablet Sketch Explainer (`ipad-sketch`), Marker on
-Paper (`marker-paper`).
+`~/lemo-opuscar`, `LIB=` in its output) in one of these 6 **Sketch & Board** styles:
+Whiteboard Explainer (`whiteboard`), Chalkboard (`chalkboard`), Sketchnote (`sketchnote`), Stick-figure Explainer
+(`stick-explainer`), Tablet Sketch Explainer (`ipad-sketch`), Marker on Paper (`marker-paper`).
+- **Never use One-line Drawing (`one-line`), the style of the first reel `films/min-due/` (Shrey, 2026-12-16: "don't
+  use the single line drawing ever").** `films/min-due/` stays only as a pipeline example, not as a look.
 - **Switch styles by content; never stick to one** (Shrey: "keep switching according to the content"). Pick the style
   whose native moves fit the concept (a number worked out → Marker on Paper or Chalkboard; a "tum vs company" story →
-  Stick-figure; a process or business model → Whiteboard or Sketchnote; a single trap or a graph → One-line;
-  a product or object → Tablet Sketch). Never the same style as the previous reel (`style` in `log.json`); prefer
+  Stick-figure; a process or business model → Whiteboard or Sketchnote; a single trap or a graph → Chalkboard or
+  Whiteboard; a product or object → Tablet Sketch). Never the same style as the previous reel (`style` in `log.json`); prefer
   one not used in the last 3 reels. If two fit equally, pick at random.
 - Follow the library: `AGENTS.md` (Workflow), the style's `STYLE.md` (fixed), `DIRECTOR.md`, `TECHNIQUE.md`. Skip the
   brief questions (the brief is this file): language Hinglish, voice = the Bunty mp3 (no TTS), no storyboard.
