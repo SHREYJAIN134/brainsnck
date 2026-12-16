@@ -1,0 +1,22 @@
+"49 aur daalo... delivery FREE?" — Howzat Tech reel (@howzat.tech), 2026-12-16
+Style: Marker on Paper (Sketch & Board), directed with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).
+The page engine (pen.js: marker brush, ink density, glyph-skeleton handwriting, paper; film.js: element timeline, camera,
+peel, push-through) and the felt-marker foley recipe are adapted from that style's open demo source; tools/skeleton.py is
+the demo's glyph-skeleton tool.
+
+Everything visual is drawn by code in this folder (index.html, film.js, pen.js). No logos, no brands, no real people:
+the cart, the bags, the scooters and the chocolate bar are generic marker drawings; the voice and the sheets say "app".
+
+Fonts (SIL Open Font License 1.1, licence text in fonts/):
+  Kalam (Bold and Regular) — Indian Type Foundry (github.com/google/fonts/tree/main/ofl/kalam)
+
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (free plan; credit "Voice: elevenlabs.io" in the caption).
+Caption timings: Kokoro TTS reference (Apache-2.0, voice hm_omega) aligned onto the voice with DTW (howzat/engine/align.py),
+then set by hand on Bunty's pauses (timings.json).
+Music: original, synthesised in mix.py (Karplus-Strong pizzicato bass, additive staccato clarinet and glockenspiel, noise
+shaker, claves). Sound effects synthesised in mix.py (felt marker from the page's pen-downs, paper peels, air on the push, room tone).
+
+Facts (see ../../scripts/2026-12-16_free-delivery.json): DT Next/IANS (19 Aug 2026: Zepto's free-delivery minimum order
+₹149 → ₹199 in normal hours, up to ₹299 at peak; "could encourage customers to add more products to their baskets"),
+Inc42 (1 Sep 2026: ₹99 → ₹149 → ₹199), Goodreturns (20 Aug 2026: a ₹150 cart adding a product worth at least ₹49; a ₹100
+order needs almost the same delivery effort as a ₹300 one). The ₹150 + ₹49 = ₹199 cart is Goodreturns' example.

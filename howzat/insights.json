@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14 14:25 IST",
+  "checked": "2026-12-16 12:40 IST",
   "how": "views = number on each tile of instagram.com/howzat.tech/reels (Shrey's Chrome); likes/comments = Graph API media list via Zapier. The Zapier connection has no Insights permission (reach, watch time, shares, saves give error #10).",
   "reels": [
     {"date": "2026-10-31", "slug": "google-maps", "kind": "main", "views": 1129, "likes": 22, "comments": 0, "angle": "true viral story with a character (99 phones prank)", "conflict": true},
@@ -41,6 +41,7 @@
     {"date": "2026-12-10", "slug": "vb-meal", "kind": "main", "views": 1212, "likes": 0, "comments": 0, "angle": "railway money: tum (ghar ka paratha) vs railway (Rs 240 meal charge forced on the ticket) + fresh news (3 Dec circular, 39 Vande Bharat, 'No food' removed) + public/MP backlash and the 9 Dec U-turn + stakes (your money)", "conflict": true},
     {"date": "2026-12-13", "slug": "hidden-fee", "kind": "main", "views": 129, "likes": 0, "comments": 0, "angle": "paisa: true story, one buyer (Rs 23 hidden platform fee on a hoodie order) vs a big app + consumer commission win (Rs 30,023, 25 Nov 2026) + stakes (every order's fees)", "conflict": true},
     {"date": "2026-12-13", "slug": "min-due", "kind": "main", "views": 161, "likes": 0, "comments": 0, "angle": "paisa: credit card minimum due trap (bank's friendly 'bas 2,500' vs a year of payments that barely move the debt) + stakes (36% interest); first Lemo-Opuscar look (One-line Drawing)", "conflict": true},
-    {"date": "2026-12-14", "slug": "shrinkflation", "kind": "main", "views": 0, "likes": 0, "comments": 0, "angle": "business: shrinkflation trick (₹5 price kept, chips 17 g -> 8 g, tum vs company) + stakes (price per gram doubles); Lemo-Opuscar Tablet Sketch look", "conflict": true}
+    {"date": "2026-12-14", "slug": "shrinkflation", "kind": "main", "views": 1343, "likes": 0, "comments": 0, "angle": "business: shrinkflation trick (₹5 price kept, chips 17 g -> 8 g, tum vs company) + stakes (price per gram doubles); Lemo-Opuscar Tablet Sketch look", "conflict": true},
+    {"date": "2026-12-16", "slug": "free-delivery", "kind": "main", "views": 0, "likes": 0, "comments": 0, "angle": "business: free-delivery threshold trick (₹150 cart, '₹49 aur daalo', app's line ₹149 -> ₹199, tum vs app) + stakes (extra spend every order); Lemo-Opuscar Marker on Paper look", "conflict": true}
   ]
 }

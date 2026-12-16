@@ -106,6 +106,10 @@ karo!". In `topics.json`, topics outside these two pillars are out of the niche:
      reel, One-line Drawing) 03:45 IST. Compare the new look against these once they are 48 h old.
    - 2026-12-14: the two 2026-12-13 money reels are low early: hidden-fee 129 (~13 h), min-due 161 (~10.5 h, first
      Lemo-Opuscar look). Too early to judge (< 48 h); shrinkflation (business, Tablet Sketch) posted 14:47 IST.
+   - 2026-12-16: shrinkflation (business: everyday pack + company trick + tum vs company, Tablet Sketch) 1,343 in ~46 h, back
+     with the villain reels; the two 2026-12-13 paisa reels flopped at 3+ days (min-due 161, hidden-fee 129), so the new look
+     is not the problem: a business trick on an everyday buy works, a paisa explainer does not. free-delivery (business,
+     Marker on Paper) posted 13:12 IST.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,
@@ -165,6 +169,8 @@ Shrey is on the ElevenLabs **free plan**: Bunty works on the website only, not t
    tags included). Click **Generate speech** once. No retakes, ever.
    Note the remaining credits after generating; they go in the final message (section 9).
 4. When it finishes, pause playback, click the download icon in the bottom player (Generation 1).
+   (2026-12-16: the site now makes two versions per generation, "Version 1" and "Version 2", and charges once; take
+   Version 1, which the bottom player shows, and never generate again.)
 5. `device_list_dir` on `C:\Users\SHREY JAIN\Downloads`, take the newest `ElevenLabs_*Bunty*.mp3` (modified in the
    last few minutes), and `device_stage_files` it into the container. Close your Chrome tab.
 If ElevenLabs is out of credits, or the sign-in to `shreystudyonly@gmail.com` above fails: post nothing, tell Shrey in

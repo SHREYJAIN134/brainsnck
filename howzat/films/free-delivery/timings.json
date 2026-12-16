@@ -1,0 +1,197 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "s": 0.044,
+   "e": 5.41
+  },
+  {
+   "i": 1,
+   "s": 5.9,
+   "e": 6.98
+  },
+  {
+   "i": 2,
+   "s": 7.53,
+   "e": 11.5
+  },
+  {
+   "i": 3,
+   "s": 11.84,
+   "e": 16.25
+  },
+  {
+   "i": 4,
+   "s": 16.62,
+   "e": 19.36
+  },
+  {
+   "i": 5,
+   "s": 19.79,
+   "e": 22.05
+  }
+ ],
+ "chunks": [
+  {
+   "s": 0.044,
+   "e": 2.02,
+   "text": "Cart 150 ka...",
+   "kw": "150",
+   "col": "y",
+   "line": 0
+  },
+  {
+   "s": 2.02,
+   "e": 2.9,
+   "text": "app bola:",
+   "kw": "app",
+   "col": "y",
+   "line": 0
+  },
+  {
+   "s": 2.9,
+   "e": 4.55,
+   "text": "49 aur daalo,",
+   "kw": "49",
+   "col": "r",
+   "line": 0
+  },
+  {
+   "s": 4.55,
+   "e": 5.9,
+   "text": "delivery FREE!",
+   "kw": "FREE",
+   "col": "g",
+   "line": 0
+  },
+  {
+   "s": 5.9,
+   "e": 6.66,
+   "text": "Tumne chocolate",
+   "kw": "chocolate",
+   "col": "y",
+   "line": 1
+  },
+  {
+   "s": 6.66,
+   "e": 7.53,
+   "text": "daal di.",
+   "kw": "",
+   "col": "",
+   "line": 1
+  },
+  {
+   "s": 7.53,
+   "e": 8.32,
+   "text": "100 ka order",
+   "kw": "100",
+   "col": "y",
+   "line": 2
+  },
+  {
+   "s": 8.32,
+   "e": 9.78,
+   "text": "ho ya 300 ka...",
+   "kw": "300",
+   "col": "y",
+   "line": 2
+  },
+  {
+   "s": 9.78,
+   "e": 10.66,
+   "text": "delivery kharcha",
+   "kw": "kharcha",
+   "col": "y",
+   "line": 2
+  },
+  {
+   "s": 10.66,
+   "e": 11.84,
+   "text": "lagbhag same.",
+   "kw": "same",
+   "col": "r",
+   "line": 2
+  },
+  {
+   "s": 11.84,
+   "e": 13.02,
+   "text": "Isliye app ne",
+   "kw": "app",
+   "col": "y",
+   "line": 3
+  },
+  {
+   "s": 13.02,
+   "e": 13.77,
+   "text": "free delivery",
+   "kw": "free",
+   "col": "g",
+   "line": 3
+  },
+  {
+   "s": 13.77,
+   "e": 15.89,
+   "text": "149 se 199",
+   "kw": "199",
+   "col": "r",
+   "line": 3
+  },
+  {
+   "s": 15.89,
+   "e": 16.62,
+   "text": "kar di!",
+   "kw": "",
+   "col": "",
+   "line": 3
+  },
+  {
+   "s": 16.62,
+   "e": 18.03,
+   "text": "Deal tumhe lagi...",
+   "kw": "Deal",
+   "col": "y",
+   "line": 4
+  },
+  {
+   "s": 18.03,
+   "e": 18.86,
+   "text": "cart app ka",
+   "kw": "app",
+   "col": "y",
+   "line": 4
+  },
+  {
+   "s": 18.86,
+   "e": 19.79,
+   "text": "BADA hua!",
+   "kw": "BADA",
+   "col": "r",
+   "line": 4
+  },
+  {
+   "s": 19.79,
+   "e": 20.36,
+   "text": "Business ke",
+   "kw": "Business",
+   "col": "y",
+   "line": 5
+  },
+  {
+   "s": 20.36,
+   "e": 21.58,
+   "text": "aise raaz...",
+   "kw": "raaz",
+   "col": "y",
+   "line": 5
+  },
+  {
+   "s": 21.58,
+   "e": 22.1,
+   "text": "follow karo!",
+   "kw": "follow",
+   "col": "g",
+   "line": 5
+  }
+ ],
+ "dur": 22.282
+}
