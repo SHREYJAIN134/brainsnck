@@ -1,0 +1,28 @@
+"Ticket 300 ki... popcorn 400 ka?!" — Howzat Tech reel (@howzat.tech), 2026-12-17
+Style: Sketchnote (Sketch & Board), directed with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).
+pen.js (fineliner, marker, stroke-by-stroke lettering, stroke timeline) is adapted from that style's open demo source;
+tools/skeleton.py is the demo's glyph-skeleton tool; the pen foley recipe in mix.py follows its demo mix.
+
+Everything visual is drawn by code in this folder. No logos, no brands, no film titles, no real people: the ticket, tub,
+film camera and cinema front are generic drawings.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/), from github.com/google/fonts:
+  Kalam Bold — Indian Type Foundry · Patrick Hand — Patrick Wagesreiter
+
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (free plan; credit "Voice: elevenlabs.io" in the caption).
+Caption timings: Kokoro TTS reference (Apache-2.0) aligned onto the voice with DTW (howzat/engine/align.py), then set by
+hand on Bunty's pauses.
+Music and sound effects: original, synthesised in mix.py (marimba, kalimba, glockenspiel, pizzicato, pen and marker) and the
+library's core/audio/sfx.py (click, whoosh).
+
+Facts:
+  Average ticket ₹298, food and drink ₹153 a head, PVR INOX, July–Sept 2026: Business Standard/PTI, 28 Oct 2026
+    https://www.business-standard.com/companies/quarterly-results/pvr-inox-q2-profit-up-2-fold-at-263-1-cr-on-strong-box-office-performance-126102801195_1.html
+  Distributor's share 50% in week 1, falling later: Business Standard, 13 Oct 2011 (the 2009 agreement; a Pinkvilla piece of
+    20 Oct 2026 still describes the same structure)
+    https://www.business-standard.com/article/companies/hollywood-studios-multiplexes-compromise-on-revenue-sharing-111101300029_1.html
+  Popcorn ₹159 to ₹400: Ajay Bijli (PVR INOX) in Business Today, 24 Dec 2025
+    https://www.businesstoday.in/industry/story/do-your-homework-were-not-costly-pvr-md-hits-back-at-critics-defends-ticket-and-popcorn-prices-508101-2025-12-24
+  Food gross margin about 74% → 77–78% (an analyst's figure on the Q2 FY27 earnings call, 28 Oct 2026)
+    https://stockanalysis.com/quote/nse/PVRINOX/transcripts/714990-q2-26-27/
+"₹75 of ₹100" is gross margin, before rent, staff and power (said in the caption).

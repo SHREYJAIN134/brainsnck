@@ -111,6 +111,9 @@ karo!". In `topics.json`, topics outside these two pillars are out of the niche:
      with the villain reels; the two 2026-12-13 paisa reels flopped at 3+ days (min-due 161, hidden-fee 129), so the new look
      is not the problem: a business trick on an everyday buy works, a paisa explainer does not. free-delivery (business,
      Marker on Paper) posted 13:12 IST.
+   - 2026-12-17: free-delivery (business: app trick on an everyday buy, tum vs app, Marker on Paper) 1,424 in ~28 h, the
+     second business-trick win in a row after shrinkflation (1,344, flat at ~3 days). min-due 161 and hidden-fee 129 stay
+     flat: paisa needs a true case or a villain, not an explainer. popcorn (business, Sketchnote, film release day) posted 17:55 IST.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,

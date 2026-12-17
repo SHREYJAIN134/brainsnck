@@ -1,0 +1,187 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "s": 0.16,
+   "e": 4.46,
+   "text": "Film dekhne gaye... ticket 300 ki, popcorn 400 ka?!"
+  },
+  {
+   "i": 1,
+   "s": 4.72,
+   "e": 7.25,
+   "text": "Ticket ka lagbhag aadha... film walon ka!"
+  },
+  {
+   "i": 2,
+   "s": 7.62,
+   "e": 10.13,
+   "text": "Par popcorn? Uska paisa theatre ka!"
+  },
+  {
+   "i": 3,
+   "s": 10.77,
+   "e": 13.9,
+   "text": "100 ke popcorn pe... lagbhag 75 ki kamai!"
+  },
+  {
+   "i": 4,
+   "s": 14.26,
+   "e": 17.17,
+   "text": "Matlab film BULATI hai... popcorn KAMATA hai!"
+  },
+  {
+   "i": 5,
+   "s": 17.54,
+   "e": 19.75,
+   "text": "Business ke aise raaz... follow karo!"
+  }
+ ],
+ "chunks": [
+  {
+   "line": 0,
+   "s": 0.16,
+   "e": 1.72,
+   "text": "Film dekhne gaye...",
+   "kw": "",
+   "col": ""
+  },
+  {
+   "line": 0,
+   "s": 1.72,
+   "e": 3.21,
+   "text": "ticket 300 ki,",
+   "kw": "300",
+   "col": ""
+  },
+  {
+   "line": 0,
+   "s": 3.21,
+   "e": 4.46,
+   "text": "popcorn 400 ka?!",
+   "kw": "400",
+   "col": "y"
+  },
+  {
+   "line": 1,
+   "s": 4.72,
+   "e": 5.34,
+   "text": "Ticket ka",
+   "kw": "",
+   "col": ""
+  },
+  {
+   "line": 1,
+   "s": 5.34,
+   "e": 6.49,
+   "text": "lagbhag aadha...",
+   "kw": "aadha",
+   "col": "y"
+  },
+  {
+   "line": 1,
+   "s": 6.49,
+   "e": 7.25,
+   "text": "film walon ka!",
+   "kw": "",
+   "col": ""
+  },
+  {
+   "line": 2,
+   "s": 7.62,
+   "e": 8.82,
+   "text": "Par popcorn?",
+   "kw": "popcorn",
+   "col": "y"
+  },
+  {
+   "line": 2,
+   "s": 8.82,
+   "e": 9.47,
+   "text": "Uska paisa",
+   "kw": "",
+   "col": ""
+  },
+  {
+   "line": 2,
+   "s": 9.47,
+   "e": 10.13,
+   "text": "theatre ka!",
+   "kw": "theatre",
+   "col": "y"
+  },
+  {
+   "line": 3,
+   "s": 10.77,
+   "e": 12.32,
+   "text": "100 ke popcorn pe...",
+   "kw": "100",
+   "col": ""
+  },
+  {
+   "line": 3,
+   "s": 12.32,
+   "e": 13.36,
+   "text": "lagbhag 75",
+   "kw": "75",
+   "col": "y"
+  },
+  {
+   "line": 3,
+   "s": 13.36,
+   "e": 13.9,
+   "text": "ki kamai!",
+   "kw": "kamai",
+   "col": ""
+  },
+  {
+   "line": 4,
+   "s": 14.26,
+   "e": 15.1,
+   "text": "Matlab film",
+   "kw": "",
+   "col": ""
+  },
+  {
+   "line": 4,
+   "s": 15.1,
+   "e": 16.07,
+   "text": "BULATI hai...",
+   "kw": "BULATI",
+   "col": "y"
+  },
+  {
+   "line": 4,
+   "s": 16.07,
+   "e": 17.17,
+   "text": "popcorn KAMATA hai!",
+   "kw": "KAMATA",
+   "col": "y"
+  },
+  {
+   "line": 5,
+   "s": 17.54,
+   "e": 18.16,
+   "text": "Business ke",
+   "kw": "",
+   "col": ""
+  },
+  {
+   "line": 5,
+   "s": 18.16,
+   "e": 19.22,
+   "text": "aise raaz...",
+   "kw": "",
+   "col": ""
+  },
+  {
+   "line": 5,
+   "s": 19.22,
+   "e": 19.75,
+   "text": "follow karo!",
+   "kw": "follow",
+   "col": "y"
+  }
+ ],
+ "dur": 19.958
+}
