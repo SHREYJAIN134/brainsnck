@@ -1,0 +1,13 @@
+Mahina 30 din ka... recharge 28 ka?! — Howzat Tech reel, 2026-12-19
+
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (elevenlabs.io, free plan: credit
+"Voice: elevenlabs.io" in the post caption).
+Style and engine: Chalkboard from the Lemo-Opuscar style library (github.com/lemomo-ai/lemo-opuscar; MIT-style
+licence); chalk engine, stage, post pass adapted from its demo.
+Board font: EMS Readability by Sheldon B. Michaels, SVG conversion by Windell H. Oskay (derivative of Source Sans Pro
+by Paul D. Hunt, Adobe), SIL Open Font License 1.1 (fonts/OFL-EMS.txt); from the hersheytext npm package.
+Subtitle font: Kalam by Indian Type Foundry, SIL Open Font License 1.1 (fonts/OFL-kalam.txt); google/fonts.
+Music and sound: synthesised in mix.py (Karplus-Strong guitar and pizzicato, modal marimba, noise-based chalk, felt
+and air); no samples.
+Facts: Business Today, 9 Dec 2026 (DAM Capital report of 7 Dec 2026; 28-day plans, ~13 recharges a year); The Tribune /
+PTI, 27 Jan 2022 (TRAI order: at least one 30-day plan). Links in howzat/scripts/2026-12-19_recharge-28.json.

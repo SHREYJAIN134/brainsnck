@@ -114,6 +114,9 @@ karo!". In `topics.json`, topics outside these two pillars are out of the niche:
    - 2026-12-17: free-delivery (business: app trick on an everyday buy, tum vs app, Marker on Paper) 1,424 in ~28 h, the
      second business-trick win in a row after shrinkflation (1,344, flat at ~3 days). min-due 161 and hidden-fee 129 stay
      flat: paisa needs a true case or a villain, not an explainer. popcorn (business, Sketchnote, film release day) posted 17:55 IST.
+   - 2026-12-19: popcorn (business: theatre trick on an everyday buy, tum vs theatre, Sketchnote) 1,238 at ~42 h: business
+     tricks 3/3 now (shrinkflation 1,347, free-delivery 1,425). No reel 2026-12-18 (run fired late). recharge-28 (business:
+     28-day 'monthly' plans = 13 recharges, first Chalkboard reel) posted today.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,
