@@ -723,5 +723,24 @@
     "permalink": "https://www.instagram.com/reel/DhHtfaQJrZN/",
     "youtube_url": "https://youtube.com/shorts/kE4R3GcKRQQ",
     "note": "scheduled run (17:10 IST slot on 2026-12-18, fired 11:43 IST on 2026-12-19; no 2026-12-18 or 2026-12-19 entry, so today's reel; 2026-12-18 had no reel). Views refresh: popcorn 1,238 (~42 h), free-delivery 1,425, shrinkflation 1,347: business tricks 3/3. Topic: recharge-28 scored 7 (mass 2 + trick 2 + stakes 2 + fresh 1: Business Today 9 Dec 2026, DAM Capital expects ~15% tariff hike by April 2027; most short plans still 28 days though TRAI asked for a 30-day plan in Jan 2022), above n116 PAN case (6). Lemo-Opuscar Chalkboard (chalkboard; last styles sketchnote, marker-paper, ipad-sketch): time line of days 1-28, orange = the days beyond 28 -> the 13th tally -> the 299 in the company's pocket; write-wipe-rewrite '1 MAHINA = 30 -> 28 DIN'; an orange line sews the two panels; source in films/recharge-28/ (board font EMS Readability from the hersheytext npm package, chalk sound synthesised: Wikimedia and GitLab are blocked here). ElevenLabs: wasp04897 was signed in, signed out, Sign in with Google to shreystudyonly@gmail.com (no prompt), settings email checked; voice was Adam, switched to Bunty from My voices, Eleven v4; generated once (262 chars, 2 versions, charged once; Version 1 used; first download click did nothing, second worked); credits 6,601 before, 6,339 after. First publish_video said 'Video is still processing' (not on IG after 3 min); second worked at ~12:17 IST (4 Zapier tasks). YouTube: switched The all rounders -> How's That and back; checks complete, published ~12:24 IST."
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "fake-timer",
+    "title": "Sirf 2 MINUTE bache... ya NAKLI timer?!",
+    "pillar": "business",
+    "angle": "false urgency: fake sale countdown timers (dark pattern)",
+    "style": "stick-explainer",
+    "sources": [
+      "https://webtransparency.cs.princeton.edu/dark-patterns",
+      "https://arxiv.org/pdf/1907.07032",
+      "https://www.argus-p.com/updates/updates/overview-of-the-consumer-protection-e-commerce-amendment-rules-2026/",
+      "https://inc42.com/buzz/most-consumer-platforms-rife-with-dark-patterns-despite-regulatory-action-survey/"
+    ],
+    "video_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-21_0232_howzat-fake-timer.mp4",
+    "cover_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-21_0232_howzat-fake-timer.jpg",
+    "permalink": "https://www.instagram.com/reel/DhL0sDsAzuh/",
+    "youtube_url": "https://youtube.com/shorts/MJwSlVA0JYA",
+    "note": "previous day's reel posted after midnight: this was 2026-12-20's scheduled run (slot 17:10 IST, fired 01:58 IST on 2026-12-21; no 2026-12-20 entry), so 2026-12-21 still needs its own reel. Views refresh: recharge-28 156 (~38 h), popcorn 1,238, free-delivery 1,425, shrinkflation 1,347. Topic: n37 false urgency scored 6 (mass 2 + trick 2 + stakes 1 + fresh 1: dark-pattern self-audit binding from 1 Jan 2027; LocalCircles Nov 2026), above n116 PAN case and n119 drip pricing (5). Lemo-Opuscar Stick-figure Explainer (stick-explainer, first time; last styles chalkboard, sketchnote, marker-paper): Tum + a sale panel with an accent countdown, pull back to a crowd of shoppers under timers, five join hands and the accent run marks 2 of 5 timers fake, 00:00 snaps to 10:00, the digits fall and grey; source in films/fake-timer/. ElevenLabs: shreystudyonly@gmail.com already signed in (settings email checked), Bunty already selected, Eleven v4; old recharge text deleted; generated once (263 chars, 2 versions, charged once; Version 1 used); credits 6,339 before, 6,076 after. The bottom player's download button stayed disabled ('Loading...') and the history download did nothing; after a page reload the history item matching Version 1 (19.644 s) was loaded into the player and its audio saved to Downloads with a JS download link (a 20-byte test file howzat_dl_test.txt was also left in Downloads). First publish_video said 'Video is still processing' (not on IG after 3 min); second worked at ~02:41 IST (4 Zapier tasks). YouTube: switched The all rounders -> How's That and back; checks complete, published ~02:45 IST."
   }
 ]

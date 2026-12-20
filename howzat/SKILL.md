@@ -117,6 +117,9 @@ karo!". In `topics.json`, topics outside these two pillars are out of the niche:
    - 2026-12-19: popcorn (business: theatre trick on an everyday buy, tum vs theatre, Sketchnote) 1,238 at ~42 h: business
      tricks 3/3 now (shrinkflation 1,347, free-delivery 1,425). No reel 2026-12-18 (run fired late). recharge-28 (business:
      28-day 'monthly' plans = 13 recharges, first Chalkboard reel) posted today.
+   - 2026-12-21: recharge-28 only 156 at ~38 h, the first business-trick flop: a telecom/phone topic, and phone topics flop even
+     as a business trick (caller-name 141, sim-binding 201). popcorn flat at 1,238. fake-timer (business: false urgency on a
+     sale app, tum vs app, first Stick-figure reel) posted 02:41 IST.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,
@@ -178,6 +181,10 @@ Shrey is on the ElevenLabs **free plan**: Bunty works on the website only, not t
 4. When it finishes, pause playback, click the download icon in the bottom player (Generation 1).
    (2026-12-16: the site now makes two versions per generation, "Version 1" and "Version 2", and charges once; take
    Version 1, which the bottom player shows, and never generate again.)
+   (2026-12-21: the player's download button stayed disabled ("Loading..." on both versions) and the History tab's
+   download icon did nothing. Fix without a new generation: reload the page, open History, press Play on the item whose
+   length matches Version 1 (the player's `audio.duration`), then in javascript_tool fetch the player's `audio.src`
+   (a data: URL) into a blob and click a temporary `<a download="ElevenLabs_<date>_Bunty_<slug>.mp3">` for it.)
 5. `device_list_dir` on `C:\Users\SHREY JAIN\Downloads`, take the newest `ElevenLabs_*Bunty*.mp3` (modified in the
    last few minutes), and `device_stage_files` it into the container. Close your Chrome tab.
 If ElevenLabs is out of credits, or the sign-in to `shreystudyonly@gmail.com` above fails: post nothing, tell Shrey in

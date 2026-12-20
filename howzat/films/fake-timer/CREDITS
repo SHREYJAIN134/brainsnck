@@ -1,0 +1,14 @@
+Sirf 2 MINUTE bache... ya NAKLI timer?! — Howzat Tech reel, 2026-12-21
+
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (elevenlabs.io, free plan: credit
+"Voice: elevenlabs.io" in the post caption).
+Style and engine: Stick-figure Explainer from the Lemo-Opuscar style library (github.com/lemomo-ai/lemo-opuscar;
+MIT-style licence); figure rig, springs and joined-hands geometry adapted from its demo (rig.js).
+Font: Jost by Owen Earl (indestructible type*), SIL Open Font License 1.1 (fonts/OFL-jost.txt); google/fonts.
+Music and sound: synthesised in mix.py (modal kalimba, celesta, marimba, glockenspiel, vibraphone; Karplus-Strong
+pizzicato and harp; noise-based ticks, taps and air); no samples.
+Facts: Mathur et al., "Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites" (Princeton / University
+of Chicago, CSCW 2019): 11,286 shopping websites, 393 countdown timers, 157 of them deceptive. CCPA Guidelines for
+Prevention and Regulation of Dark Patterns, 2023 (false urgency is one of 13 banned patterns); Consumer Protection
+(E-Commerce) (Amendment) Rules, 2026, in force 1 Jan 2027 (Argus Partners overview); LocalCircles study via Inc42,
+25 Nov 2026. Links in howzat/scripts/2026-12-21_fake-timer.json.
