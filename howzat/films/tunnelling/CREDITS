@@ -1,0 +1,17 @@
+Electron deewar ke PAAR?! (quantum tunnelling) — Howzat Tech reel, 2026-12-22
+
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (elevenlabs.io, free plan: credit
+"Voice: elevenlabs.io" in the post caption).
+Style and engine: Whiteboard Explainer from the Lemo-Opuscar style library (github.com/lemomo-ai/lemo-opuscar;
+MIT-style licence); engine/wb.js adapted from its demo engine for a 1080x1920 frame; marker sound model adapted from
+its demo mix.
+Fonts: EMS Tech (single-line font by Sheldon B. Michaels, SVG conversion by Windell H. Oskay, a derivative of
+Architects Daughter), SIL Open Font License 1.1 (fonts/EMSTech.json, from the library's whiteboard demo);
+Architects Daughter by Kimberly Geswein, SIL Open Font License 1.1 (fonts/OFL-ArchitectsDaughter.txt); google/fonts.
+Music and sound: synthesised in mix.py (triangle plucks, modal kalimba, sine bass and pad; noise-based marker, magnet
+and air sounds); no samples.
+Facts: OpenStax University Physics Vol. 3, "The Quantum Tunneling of Particles through Potential Barriers" (Ling,
+Sanny, Moebs; UCF Pressbooks): tunnelling through a barrier higher than the particle's energy, the wave function's
+attenuation inside the barrier, the strong dependence on barrier width, its role in models of the Sun. Yale
+Ismail-Beigi group, "Flash Drives: methods and materials": erasing flash memory uses quantum tunnelling through the
+insulating oxide. Links in howzat/scripts/2026-12-22_tunnelling.json.

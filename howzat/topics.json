@@ -1181,5 +1181,16 @@
     "angle": "New Year surge pricing",
     "score": 4,
     "why": "fresh idea 2026-12-21: New Year getaways, room tariffs up 10-20% with premium packages (2026 reports); mass 1 (few travel on NYE) + trick 1 (event demand pricing) + stakes 1 + fresh 1; close to cab surge (2026-11-16) and flight fare; verify a current Indian case first"
+  },
+  {
+    "n": 121,
+    "topic": "Electron deewar ke paar kaise nikal jaata hai? (quantum tunnelling)",
+    "hook": "Ball deewar pe maaro... wapas aayegi. Par electron? Deewar ke PAAR!",
+    "pillar": "quantum",
+    "angle": "quantum tunnelling (wave leaks through a thin barrier; flash memory uses it)",
+    "score": 5,
+    "why": "first reel of the quantum series (Shrey's topic rule 2026-12-22): mass 2 (everyone knows ball vs wall, every phone has flash memory) + story 2 (the impossible escape) + stakes 1 (your phone memory) + fresh 0; not yet in log.json",
+    "status": "posted",
+    "permalink": "https://www.instagram.com/reel/DhQO1qntoKm/"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21 02:00 IST",
+  "checked": "2026-12-22 19:15 IST",
   "how": "views = number on each tile of instagram.com/howzat.tech/reels (Shrey's Chrome); likes/comments = Graph API media list via Zapier. The Zapier connection has no Insights permission (reach, watch time, shares, saves give error #10).",
   "reels": [
     {"date": "2026-10-31", "slug": "google-maps", "kind": "main", "views": 1129, "likes": 22, "comments": 0, "angle": "true viral story with a character (99 phones prank)", "conflict": true},
@@ -45,6 +45,6 @@
     {"date": "2026-12-16", "slug": "free-delivery", "kind": "main", "views": 1425, "likes": 0, "comments": 0, "angle": "business: free-delivery threshold trick (₹150 cart, '₹49 aur daalo', app's line ₹149 -> ₹199, tum vs app) + stakes (extra spend every order); Lemo-Opuscar Marker on Paper look", "conflict": true},
     {"date": "2026-12-17", "slug": "popcorn", "kind": "main", "views": 1238, "likes": 0, "comments": 0, "angle": "business: multiplex popcorn (ticket ₹300 is shared with the film's distributor, popcorn ₹400 is the theatre's own, ~₹75 of ₹100 gross margin; tum vs theatre) + stakes (every movie trip) + news (Avengers: Doomsday opened in India the same day); Lemo-Opuscar Sketchnote look", "conflict": true},
     {"date": "2026-12-19", "slug": "recharge-28", "kind": "main", "views": 156, "likes": 0, "comments": 0, "angle": "business: 28-day 'monthly' prepaid plans = 13 recharges a year, one extra recharge to the company (tum vs company) + stakes (every phone) + news (~15% tariff hike expected by April 2027); Lemo-Opuscar Chalkboard look", "conflict": true},
-    {"date": "2026-12-21", "slug": "fake-timer", "kind": "main", "views": 0, "likes": 0, "comments": 0, "angle": "business: false urgency, fake sale countdown timers (Princeton study: 157 of 393 timers deceptive, ~2 in 5; tum vs app: panic-buy at 02:00, timer resets to 10:00 with the same offer) + stakes (every online sale) + news (dark-pattern self-audit binding from 1 Jan 2027); first Lemo-Opuscar Stick-figure Explainer look", "conflict": true}
+    {"date": "2026-12-21", "slug": "fake-timer", "kind": "main", "views": 204, "likes": 0, "comments": 0, "angle": "business: false urgency, fake sale countdown timers (Princeton study: 157 of 393 timers deceptive, ~2 in 5; tum vs app: panic-buy at 02:00, timer resets to 10:00 with the same offer) + stakes (every online sale) + news (dark-pattern self-audit binding from 1 Jan 2027); first Lemo-Opuscar Stick-figure Explainer look", "conflict": true}
   ]
 }

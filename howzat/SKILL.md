@@ -120,6 +120,9 @@ karo!". In `topics.json`, topics outside these two pillars are out of the niche:
    - 2026-12-21: recharge-28 only 156 at ~38 h, the first business-trick flop: a telecom/phone topic, and phone topics flop even
      as a business trick (caller-name 141, sim-binding 201). popcorn flat at 1,238. fake-timer (business: false urgency on a
      sale app, tum vs app, first Stick-figure reel) posted 02:41 IST.
+   - 2026-12-22: fake-timer only 204 at ~40 h, a second business flop in a row after recharge-28 (156). Topic rule changed
+     in the scheduled prompt (Shrey, 2026-12-22): every reel is now a Hinglish quantum explainer, one idea per reel. First one:
+     tunnelling (ball vs wall hook, phone memory payoff, first Whiteboard reel) posted 19:42 IST; compare at 48 h.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,

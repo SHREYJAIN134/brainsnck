@@ -742,5 +742,22 @@
     "permalink": "https://www.instagram.com/reel/DhL0sDsAzuh/",
     "youtube_url": "https://youtube.com/shorts/MJwSlVA0JYA",
     "note": "previous day's reel posted after midnight: this was 2026-12-20's scheduled run (slot 17:10 IST, fired 01:58 IST on 2026-12-21; no 2026-12-20 entry), so 2026-12-21 still needs its own reel. Views refresh: recharge-28 156 (~38 h), popcorn 1,238, free-delivery 1,425, shrinkflation 1,347. Topic: n37 false urgency scored 6 (mass 2 + trick 2 + stakes 1 + fresh 1: dark-pattern self-audit binding from 1 Jan 2027; LocalCircles Nov 2026), above n116 PAN case and n119 drip pricing (5). Lemo-Opuscar Stick-figure Explainer (stick-explainer, first time; last styles chalkboard, sketchnote, marker-paper): Tum + a sale panel with an accent countdown, pull back to a crowd of shoppers under timers, five join hands and the accent run marks 2 of 5 timers fake, 00:00 snaps to 10:00, the digits fall and grey; source in films/fake-timer/. ElevenLabs: shreystudyonly@gmail.com already signed in (settings email checked), Bunty already selected, Eleven v4; old recharge text deleted; generated once (263 chars, 2 versions, charged once; Version 1 used); credits 6,339 before, 6,076 after. The bottom player's download button stayed disabled ('Loading...') and the history download did nothing; after a page reload the history item matching Version 1 (19.644 s) was loaded into the player and its audio saved to Downloads with a JS download link (a 20-byte test file howzat_dl_test.txt was also left in Downloads). First publish_video said 'Video is still processing' (not on IG after 3 min); second worked at ~02:41 IST (4 Zapier tasks). YouTube: switched The all rounders -> How's That and back; checks complete, published ~02:45 IST."
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "tunnelling",
+    "title": "Electron deewar ke PAAR?! Quantum tunnelling",
+    "pillar": "quantum",
+    "angle": "quantum tunnelling: a ball bounces off a wall, an electron sometimes ends up on the far side (its wave leaks through a thin barrier); phone flash memory uses it",
+    "style": "whiteboard",
+    "sources": [
+      "https://pressbooks.online.ucf.edu/osuniversityphysics3/chapter/the-quantum-tunneling-of-particles-through-potential-barriers/",
+      "https://volga.eng.yale.edu/teaching-resources/flash-drives/methods-and-materials"
+    ],
+    "video_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-22_1937_howzat-tunnelling.mp4",
+    "cover_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-22_1937_howzat-tunnelling.jpg",
+    "permalink": "https://www.instagram.com/reel/DhQO1qntoKm/",
+    "youtube_url": "https://youtube.com/shorts/YdQiYkcEYMg",
+    "note": "scheduled run (slot 17:10 IST, fired 19:13 IST). First reel under Shrey's new topic rule (scheduled prompt, 2026-12-22): every reel is a Hinglish quantum explainer, one idea per reel; no quantum topic in log.json before, so tunnelling (added to topics.json as a new 'quantum' pillar, ending 'Quantum ke aise raaz... follow karo!'). Views refresh: fake-timer 204 (~40 h), recharge-28 156, popcorn 1,238, free-delivery 1,425, shrinkflation 1,347. Lemo-Opuscar Whiteboard Explainer (whiteboard, first time; last styles stick-explainer, chalkboard, sketchnote): one board, a ball magnet bounces off a hatched wall, an orange electron magnet sinks into it and lifts off on the far side, a blue wave decays inside the wall and leaks out small in orange, TUNNELLING! written, then a x4 pull-back reveals the wall as one cell of a memory chip ('PHONE MEMORY'), follow box ticked; engine adapted from the demo for 1080x1920; source in films/tunnelling/. ElevenLabs: shreystudyonly@gmail.com already signed in (settings email checked), Bunty already selected, Eleven v4; old fake-timer text deleted; generated once (265 chars, 2 versions, charged once; Version 1 used, bottom-player download worked); credits 6,076 before, 5,811 after. First publish_video said 'Video is still processing' (not on IG after 3 min); second worked at ~19:42 IST (4 Zapier tasks). YouTube: switched ClipNest Studio -> How's That and back; Studio still 'Checking', clicked Publish; published ~19:50 IST (the description's last hashtag was first autocompleted to #shortsindia by a stray click and fixed before publishing)."
   }
 ]
