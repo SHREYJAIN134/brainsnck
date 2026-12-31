@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Sikka hawa me... heads ya tails?! Superposition</title>
+<style>
+@font-face{font-family:CB;src:url(fonts/Caveat-Bold.ttf);font-display:block}
+@font-face{font-family:CM;src:url(fonts/Caveat-Medium.ttf);font-display:block}
+html,body{margin:0;background:#f3eadb;overflow:hidden}
+canvas{display:block}
+</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Howzat Tech reel "Sikka hawa me... heads ya tails?! Superposition", Tablet Sketch Explainer (Lemo-Opuscar), 1080×1920.
+// One pencil page: a tossed coin drawn as four poses on its arc (its result is already set, we just don't know it), then a
+// qubit as two overlapping colour blocks (0 and 1 mixed); measuring re-registers it to one colour. Engine (pencil brush,
+// colour blocks, lettering, occlusion, cache, composite, camera, stylus) adapted from the library's ipad-sketch demo source.
+// ?cover=1 draws the cover (frame-0 image); ?clean=1 hides the stylus and subtitles.
+const W = 1080, H = 1920, FPS = 30, FULL = 21.0;
+const QS = new URLSearchParams(location.search);
+const FROM = +(QS.get('from') ?? 0), TO = +(QS.get('to') ?? FULL), CLEAN = QS.get('clean') === '1', COVER = QS.get('cover') === '1';
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+
+// ---------- canvas domain (world units = screen pixels when the whole page is seen) and buffer resolution ----------
+const X0 = -70, Y0 = -70, DW = 1220, DH = 2060, S = 1.8;
+const BW = Math.round(DW * S), BH = Math.round(DH * S);
+const PX = x => (x - X0) * S, PY = y => (y - Y0) * S;
+
+// ---------- palette ----------
+const C = {
+  paper: '#f3eadb', graphite: '#43362e', light: '#a8998a', coral: '#dc6a4c', mustard: '#f1c04f',
+  coin: '#e8b04b', coinDk: '#c98a2e', q0: '#f0b84a', q1: '#6fa9b6', q1Dk: '#4f8a98', chip: '#a9c79a', chipDk: '#86a878', steel: '#cfc8bd', eye: '#8db4d6'
+};

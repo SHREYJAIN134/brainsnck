@@ -1,0 +1,27 @@
+{
+ "title": "Sikka hawa me... heads ya tails?! Superposition",
+ "voice": "ElevenLabs Bunty – Punchy, Crisp and Reel King (website, Eleven v4)",
+ "style": "Lemo-Opuscar Tablet Sketch Explainer (Sketch & Board)",
+ "lines": [
+  "[curious] Sikka hawa me ghooma... heads ya tails?",
+  "Natija pehle se tay, bas pata nahi.",
+  "Qubit? Sach me 0 aur 1 ka MIX!",
+  "Ise kehte hain superposition.",
+  "Naapte hi mix toota... 0 ya 1.",
+  "Quantum computer isi pe chalta hai!",
+  "Quantum ke aise raaz... follow karo!"
+ ],
+ "caption": "Sikka hawa me ghoom raha ho toh heads hai ya tails? 🪙 Asal me natija pehle se tay hai, bas humein pata nahi. Par qubit ka scene alag hai! ⚛️\n\nKaise? 👇\n\n• Normal computer ka bit ya toh 0 hota hai ya 1.\n• Qubit superposition me ho sakta hai: 0 aur 1 ka ek mix, jisme dono ke chances hote hain.\n• Ye 'humein pata nahi' wala mix nahi, ye asli quantum state hai: iske 0 aur 1 wale hisse waves ki tarah jud ya kat sakte hain (interference).\n• Naapte hi (measure karte hi) mix toot jaata hai aur jawab sirf 0 ya 1 aata hai, apne chances ke hisaab se.\n• Quantum computer isi superposition (aur entanglement) ko use karke kuch khaas problems tezi se solve karta hai.\n\nQuantum ke aise aur raaz roz... follow karo @howzat.tech ⚛️\nAgla quantum topic kaunsa ho? Comment karo 👇",
+ "hashtags": "#howzattech #quantum #quantumphysics #superposition #qubit #quantumcomputing #science #scienceinhindi #hinglish #yekaisehotahai",
+ "sources": [
+  "https://www.ibm.com/think/topics/qubit"
+ ],
+ "cover": {
+  "lines": [
+   "Heads ya tails?",
+   "Dono ka MIX!"
+  ],
+  "pill": "SUPERPOSITION!",
+  "tag": ""
+ }
+}

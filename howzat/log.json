@@ -759,5 +759,21 @@
     "permalink": "https://www.instagram.com/reel/DhQO1qntoKm/",
     "youtube_url": "https://youtube.com/shorts/YdQiYkcEYMg",
     "note": "scheduled run (slot 17:10 IST, fired 19:13 IST). First reel under Shrey's new topic rule (scheduled prompt, 2026-12-22): every reel is a Hinglish quantum explainer, one idea per reel; no quantum topic in log.json before, so tunnelling (added to topics.json as a new 'quantum' pillar, ending 'Quantum ke aise raaz... follow karo!'). Views refresh: fake-timer 204 (~40 h), recharge-28 156, popcorn 1,238, free-delivery 1,425, shrinkflation 1,347. Lemo-Opuscar Whiteboard Explainer (whiteboard, first time; last styles stick-explainer, chalkboard, sketchnote): one board, a ball magnet bounces off a hatched wall, an orange electron magnet sinks into it and lifts off on the far side, a blue wave decays inside the wall and leaks out small in orange, TUNNELLING! written, then a x4 pull-back reveals the wall as one cell of a memory chip ('PHONE MEMORY'), follow box ticked; engine adapted from the demo for 1080x1920; source in films/tunnelling/. ElevenLabs: shreystudyonly@gmail.com already signed in (settings email checked), Bunty already selected, Eleven v4; old fake-timer text deleted; generated once (265 chars, 2 versions, charged once; Version 1 used, bottom-player download worked); credits 6,076 before, 5,811 after. First publish_video said 'Video is still processing' (not on IG after 3 min); second worked at ~19:42 IST (4 Zapier tasks). YouTube: switched ClipNest Studio -> How's That and back; Studio still 'Checking', clicked Publish; published ~19:50 IST (the description's last hashtag was first autocompleted to #shortsindia by a stray click and fixed before publishing)."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "superposition",
+    "title": "Sikka hawa me... heads ya tails?! Superposition",
+    "pillar": "quantum",
+    "angle": "superposition: a tossed coin's result is already set (we just don't know it), a qubit is truly a mix of 0 and 1 until measured; measuring gives 0 or 1; quantum computers use it",
+    "style": "ipad-sketch",
+    "sources": [
+      "https://www.ibm.com/think/topics/qubit"
+    ],
+    "video_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-31_1342_howzat-superposition.mp4",
+    "cover_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-31_1342_howzat-superposition.jpg",
+    "permalink": "https://www.instagram.com/reel/DhmxjO6hBps/",
+    "youtube_url": "https://youtube.com/shorts/uLu6ZW5UdPY",
+    "note": "live run on Shrey's request in this session ('run 6 times' = 6 quantum reels now, one after another; this is reel 1 of 6). The 2026-12-30 scheduled run fired 02:54 IST on 2026-12-31 and found Chrome offline (no retry could be created from a scheduled run). No reels logged 2026-12-23 to 2026-12-30. Views refresh: tunnelling 610 (~8 days), fake-timer 204, recharge-28 156, popcorn 1,242. Topic rule: quantum explainer, one idea per reel; superposition not covered before. Lemo-Opuscar Tablet Sketch Explainer (ipad-sketch; last styles whiteboard, stick-explainer, chalkboard): one pencil page, a coin drawn as four poses on its arc (the last pose already 'H' in light pencil = decided all along), the qubit as two overlapping colour blocks (0 mustard, 1 teal) = MIX, a magnifier and the 1-block erased and the 0-block re-registered whole ('0 ya 1', 50:50 swatches), a chip full of tiny mixes, SUPERPOSITION written at the top, follow capsule ticked; engine adapted from the shrinkflation film; source in films/superposition/. ElevenLabs: shreystudyonly@gmail.com already signed in (settings email checked), Bunty already selected, Eleven v4; all 6 voices generated in one sitting, each once (this one 250 chars, 2 versions, charged once; Version 1 used); credits 10,000 before the 6 (new monthly cycle), 9,750 after this one. Hosted on the media branch (raw branch URL first gave 404 from cache for ~1 min, then 200). First publish_video said 'Video is still processing' (not on IG after ~3 min); second worked at ~13:48 IST (4 Zapier tasks). YouTube: switched The all rounders -> How's That; Studio still 'Checking', clicked Publish anyway; published ~13:55 IST."
   }
 ]

@@ -1192,5 +1192,16 @@
     "why": "first reel of the quantum series (Shrey's topic rule 2026-12-22): mass 2 (everyone knows ball vs wall, every phone has flash memory) + story 2 (the impossible escape) + stakes 1 (your phone memory) + fresh 0; not yet in log.json",
     "status": "posted",
     "permalink": "https://www.instagram.com/reel/DhQO1qntoKm/"
+  },
+  {
+    "n": 122,
+    "topic": "Qubit ek saath 0 aur 1? (superposition)",
+    "hook": "Sikka hawa me ghooma... heads ya tails?",
+    "pillar": "quantum",
+    "angle": "superposition: a tossed coin's result is already set (we just don't know it), a qubit is truly a mix of 0 and 1 until measured; measuring gives 0 or 1; quantum computers use it",
+    "score": 5,
+    "why": "quantum series (Shrey's topic rule 2026-12-22): mass 2 (everyone has tossed a coin) + story 1 (decided vs truly mixed) + stakes 1 (quantum computers) + fresh 0 + foundation idea for the series; not yet in log.json",
+    "status": "posted",
+    "permalink": "https://www.instagram.com/reel/DhmxjO6hBps/"
   }
 ]

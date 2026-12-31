@@ -1,0 +1,187 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "s": 0.076,
+   "e": 3.311
+  },
+  {
+   "i": 1,
+   "s": 3.311,
+   "e": 6.285
+  },
+  {
+   "i": 2,
+   "s": 6.285,
+   "e": 9.712
+  },
+  {
+   "i": 3,
+   "s": 9.712,
+   "e": 11.761
+  },
+  {
+   "i": 4,
+   "s": 11.761,
+   "e": 14.84
+  },
+  {
+   "i": 5,
+   "s": 14.84,
+   "e": 17.015
+  },
+  {
+   "i": 6,
+   "s": 17.015,
+   "e": 19.57
+  }
+ ],
+ "chunks": [
+  {
+   "s": 0.076,
+   "e": 1.14,
+   "text": "Sikka hawa me",
+   "kw": "Sikka",
+   "col": "y",
+   "line": 0
+  },
+  {
+   "s": 1.14,
+   "e": 1.968,
+   "text": "ghooma...",
+   "kw": "ghooma",
+   "col": "y",
+   "line": 0
+  },
+  {
+   "s": 1.968,
+   "e": 3.311,
+   "text": "heads ya tails?",
+   "kw": "tails",
+   "col": "y",
+   "line": 0
+  },
+  {
+   "s": 3.311,
+   "e": 4.879,
+   "text": "Natija pehle se tay,",
+   "kw": "tay",
+   "col": "y",
+   "line": 1
+  },
+  {
+   "s": 4.879,
+   "e": 6.285,
+   "text": "bas pata nahi.",
+   "kw": "pata",
+   "col": "y",
+   "line": 1
+  },
+  {
+   "s": 6.285,
+   "e": 7.045,
+   "text": "Qubit?",
+   "kw": "Qubit",
+   "col": "y",
+   "line": 2
+  },
+  {
+   "s": 7.045,
+   "e": 8.78,
+   "text": "Sach me 0 aur 1",
+   "kw": "0",
+   "col": "y",
+   "line": 2
+  },
+  {
+   "s": 8.78,
+   "e": 9.712,
+   "text": "ka MIX!",
+   "kw": "MIX",
+   "col": "r",
+   "line": 2
+  },
+  {
+   "s": 9.712,
+   "e": 10.6,
+   "text": "Ise kehte hain",
+   "kw": "",
+   "col": "",
+   "line": 3
+  },
+  {
+   "s": 10.6,
+   "e": 11.761,
+   "text": "superposition.",
+   "kw": "superposition",
+   "col": "g",
+   "line": 3
+  },
+  {
+   "s": 11.761,
+   "e": 12.33,
+   "text": "Naapte hi",
+   "kw": "Naapte",
+   "col": "y",
+   "line": 4
+  },
+  {
+   "s": 12.33,
+   "e": 13.329,
+   "text": "mix toota...",
+   "kw": "toota",
+   "col": "r",
+   "line": 4
+  },
+  {
+   "s": 13.329,
+   "e": 14.84,
+   "text": "0 ya 1.",
+   "kw": "0",
+   "col": "y",
+   "line": 4
+  },
+  {
+   "s": 14.84,
+   "e": 15.84,
+   "text": "Quantum computer",
+   "kw": "computer",
+   "col": "y",
+   "line": 5
+  },
+  {
+   "s": 15.84,
+   "e": 17.015,
+   "text": "isi pe chalta hai!",
+   "kw": "chalta",
+   "col": "g",
+   "line": 5
+  },
+  {
+   "s": 17.015,
+   "e": 17.56,
+   "text": "Quantum ke",
+   "kw": "Quantum",
+   "col": "y",
+   "line": 6
+  },
+  {
+   "s": 17.56,
+   "e": 18.766,
+   "text": "aise raaz...",
+   "kw": "raaz",
+   "col": "y",
+   "line": 6
+  },
+  {
+   "s": 18.766,
+   "e": 19.57,
+   "text": "follow karo!",
+   "kw": "follow",
+   "col": "g",
+   "line": 6
+  }
+ ],
+ "dur": 19.57,
+ "lead": 0.0
+}
