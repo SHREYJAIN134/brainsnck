@@ -1,0 +1,27 @@
+{
+ "title": "Quantum computer tumhare bank ka taala todega?!",
+ "voice": "ElevenLabs Bunty – Punchy, Crisp and Reel King (website, Eleven v4)",
+ "style": "Lemo-Opuscar Whiteboard Explainer (Sketch & Board)",
+ "lines": [
+  "Tumhare bank app pe ganit ka taala hai.",
+  "Badi sankhya ke factor dhoondhna... computer ke bas ka nahi.",
+  "Par bada quantum computer ise tod sakta hai!",
+  "Abhi machines chhoti hain, lakhon qubits chahiye.",
+  "Ab quantum-proof taale lag rahe hain.",
+  "Quantum ke aise raaz... follow karo!"
+ ],
+ "caption": "Tumhare bank app aur websites ka 'taala' (encryption) ek ganit pe tika hai: ek bahut badi sankhya ke factor dhoondhna normal computers ke liye lagbhag na-mumkin hai. 🔐\n\nKaise? 👇\n\n• RSA jaisi encryption is baat pe chalti hai ki do bade prime numbers ko multiply karna aasaan hai, par result se wapas factor nikaalna bahut mushkil.\n• 1994 me Peter Shor ne ek quantum algorithm diya: bada aur error-free quantum computer mile, toh ye factor tezi se nikal sakte hain.\n• Aaj ke quantum computers bahut chhote hain. Google ke Craig Gidney (2025) ke andaze se RSA-2048 todne ke liye 10 lakh (1 million) se kam physical qubits chahiye, jo abhi saalon door hai.\n• Khatra: 'harvest now, decrypt later': koi aaj encrypted data chura ke rakhe aur baad me tode.\n• Isliye NIST ne 2024 me post-quantum (quantum-proof) encryption ke standards diye, aur naye taale lagne shuru ho gaye hain.\n\nYe financial advice nahi, sirf science 🙂\n\nQuantum ke aise aur raaz roz... follow karo @howzat.tech ⚛️\nAgla quantum topic kaunsa ho? Comment karo 👇",
+ "hashtags": "#howzattech #quantum #quantumcomputing #cybersecurity #encryption #postquantum #shorsalgorithm #scienceinhindi #hinglish #yekaisehotahai",
+ "sources": [
+  "https://thequantuminsider.com/2026/04/06/how-quantum-computing-affects-cryptography/",
+  "https://www.securityweek.com/quantum-decryption-of-rsa-is-much-closer-than-expected/amp/"
+ ],
+ "cover": {
+  "lines": [
+   "Quantum computer",
+   "bank ka taala?!"
+  ],
+  "pill": "HACK?!",
+  "tag": ""
+ }
+}

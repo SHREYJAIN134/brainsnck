@@ -123,6 +123,10 @@ karo!". In `topics.json`, topics outside these two pillars are out of the niche:
    - 2026-12-22: fake-timer only 204 at ~40 h, a second business flop in a row after recharge-28 (156). Topic rule changed
      in the scheduled prompt (Shrey, 2026-12-22): every reel is now a Hinglish quantum explainer, one idea per reel. First one:
      tunnelling (ball vs wall hook, phone memory payoff, first Whiteboard reel) posted 19:42 IST; compare at 48 h.
+   - 2026-12-31: tunnelling (first quantum reel: ball vs wall hook, phone memory payoff) 610 at ~8 days: 3-4x the flops but
+     about half the money-trick winners. No reels 2026-12-23 to 12-30 (Chrome offline on the runs). On Shrey's live request
+     ('run 6 times') six quantum reels went up the same day, one style each: superposition (coin), uncertainty (Hawk-Eye),
+     photon (red vs blue light), double slit, entanglement (Delhi vs Mumbai), quantum lock (bank encryption). Compare at 48 h.
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,

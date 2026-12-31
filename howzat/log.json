@@ -839,5 +839,22 @@
     "permalink": "https://www.instagram.com/reel/Dhm2YnSBQ6K/",
     "youtube_url": "https://youtube.com/shorts/-_Ue-4NHknc",
     "note": "live run on Shrey's request ('run 6 times'), reel 5 of 6. Topic rule: quantum explainer; entanglement not covered before; tum vs dost story. Lemo-Opuscar Stick-figure Explainer (stick-explainer; last styles sketchnote, marker-paper, chalkboard): Tum (DELHI) and Dost (MUMBAI) hold particles joined by the accent link, UP / DOWN / HAMESHA ULTA, ENTANGLEMENT, an envelope crossed out on the link, random flicker always opposite, a thief breaks the link and the alarm pops, QUANTUM LOCK, follow; rig adapted from the fake-timer film; source in films/entanglement/. ElevenLabs: generated once in the same sitting (258 chars, 2 versions, Version 1 used), credits ~8,950 before, ~8,692 after (counter lagged). First publish_video said 'Video is still processing' (not on IG after ~3 min); second worked at ~14:29 IST (4 Zapier tasks). YouTube: How's That; Studio 'Checking', Publish anyway; published ~14:33 IST."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "quantum-lock",
+    "title": "Quantum computer tumhare bank ka taala todega?!",
+    "pillar": "quantum",
+    "angle": "quantum computers vs encryption: the bank app's lock is maths (factoring a 617-digit number), ordinary computers can't; a big error-corrected quantum computer could (Shor 1994), today's machines are far too small (lakhs of qubits needed), so quantum-proof locks (NIST 2024) are coming in",
+    "style": "whiteboard",
+    "sources": [
+      "https://thequantuminsider.com/2026/04/06/how-quantum-computing-affects-cryptography/",
+      "https://www.securityweek.com/quantum-decryption-of-rsa-is-much-closer-than-expected/amp/"
+    ],
+    "video_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-31_1434_howzat-quantum-lock.mp4",
+    "cover_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-31_1434_howzat-quantum-lock.jpg",
+    "permalink": "https://www.instagram.com/reel/Dhm3Pm2BxmZ/",
+    "youtube_url": "https://youtube.com/shorts/VQ1-5M7e5AQ",
+    "note": "live run on Shrey's request ('run 6 times'), reel 6 of 6. Topic rule: quantum explainer; quantum computing vs encryption not covered before (paisa stakes: the bank app). Lemo-Opuscar Whiteboard Explainer (whiteboard; last styles stick-explainer, sketchnote, marker-paper): phone with a padlock + orange 'ganit', '617 digit ka number = ? × ?', a sweating computer crossed out, a blue quantum-computer chandelier whose orange arrow cracks the lock ('Shor, 1994'), AAJ chhoti vs CHAHIYE lakhon qubits bars, a blue shield + new lock QUANTUM-PROOF NIST 2024, pull back to the whole board and the follow call; engine adapted from the tunnelling film; source in films/quantum-lock/. ElevenLabs: generated once in the same sitting (270 chars, 2 versions, Version 1 used); after all 6 voices the site showed 8,421 credits remaining (10,000 at the start of this run). First publish_video said 'Video is still processing' (not on IG after ~3 min); second worked at ~14:37 IST (4 Zapier tasks). YouTube: How's That; Studio 'Checking', Publish anyway; published ~14:41 IST; then switched back to The all rounders (the channel active before the run)."
   }
 ]

@@ -1,0 +1,14 @@
+"Quantum computer tumhare bank ka taala todega?!" — Howzat Tech reel (@howzat.tech), 2026-12-31
+Style: Whiteboard Explainer (Sketch & Board), directed with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).
+The board engine (marker strokes, pens, timeline, camera, board, single-line lettering) is adapted from that style's open
+demo source (via ../tunnelling). Everything visual is drawn by code in this folder. No logos, no brands, no real people.
+
+Fonts (SIL Open Font License 1.1, licence text in fonts/): Architects Daughter (Kimberly Geswein, google/fonts) for the
+captions; EMS Tech (single-line, from the library's whiteboard demo) for the board lettering.
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (free plan; credit "Voice: elevenlabs.io" in the caption).
+Caption timings: Kokoro TTS reference (Apache-2.0, voice hm_omega) aligned onto the voice with DTW (howzat/engine/align.py),
+then snapped to Bunty's pauses. Music and sounds: original, synthesised in mix.py.
+
+Facts (see ../../scripts/2026-12-31_quantum-lock.json): The Quantum Insider (6 Apr 2026: Shor 1994; Gidney 2025 under one
+million physical qubits for RSA-2048; NIST post-quantum standards 2024; harvest now, decrypt later), SecurityWeek (3 Mar
+2026: Shor's needs about a million qubits, years away). An RSA-2048 modulus has 617 decimal digits.

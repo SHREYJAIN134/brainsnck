@@ -1247,5 +1247,16 @@
     "why": "quantum series: mass 2 (tum vs dost, two big cities) + story 2 (spooky link + thief) + stakes 1 (unhackable lock) + fresh 1 (DRDO-IIT Delhi 2025 demo); not yet in log.json",
     "status": "posted",
     "permalink": "https://www.instagram.com/reel/Dhm2YnSBQ6K/"
+  },
+  {
+    "n": 127,
+    "topic": "Quantum computer bank ka taala todega? (Shor's algorithm, post-quantum encryption)",
+    "hook": "Tumhare bank app pe ganit ka taala hai.",
+    "pillar": "quantum",
+    "angle": "quantum computers vs encryption: the bank app's lock is maths (factoring a 617-digit number), ordinary computers can't; a big error-corrected quantum computer could (Shor 1994), today's machines are far too small (lakhs of qubits needed), so quantum-proof locks (NIST 2024) are coming in",
+    "score": 6,
+    "why": "quantum series: mass 2 (everyone's bank app) + story 2 (a coming threat and the fix) + stakes 2 (your money's lock) + fresh 0; not yet in log.json",
+    "status": "posted",
+    "permalink": "https://www.instagram.com/reel/Dhm3Pm2BxmZ/"
   }
 ]

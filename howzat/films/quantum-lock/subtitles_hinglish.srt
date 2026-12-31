@@ -1,0 +1,23 @@
+1
+00:00:00,092 --> 00:00:02,908
+Tumhare bank app pe ganit ka taala hai.
+
+2
+00:00:02,908 --> 00:00:06,895
+Badi sankhya ke factor dhoondhna... computer ke bas ka nahi.
+
+3
+00:00:06,895 --> 00:00:09,897
+Par bada quantum computer ise tod sakta hai!
+
+4
+00:00:09,897 --> 00:00:13,339
+Abhi machines chhoti hain, lakhon qubits chahiye.
+
+5
+00:00:13,339 --> 00:00:15,855
+Ab quantum-proof taale lag rahe hain.
+
+6
+00:00:15,855 --> 00:00:19,500
+Quantum ke aise raaz... follow karo!
