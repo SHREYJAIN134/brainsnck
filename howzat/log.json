@@ -823,5 +823,21 @@
     "permalink": "https://www.instagram.com/reel/Dhm1UcWCRfj/",
     "youtube_url": "https://youtube.com/shorts/Djv3T-p9l40",
     "note": "live run on Shrey's request ('run 6 times'), reel 4 of 6. Topic rule: quantum explainer; double slit not covered before. Lemo-Opuscar Sketchnote (sketchnote; last styles marker-paper, chalkboard, ipad-sketch): one page, two stacked set-ups (top: dots -> yellow stripes, arcs from both slits, 'DONO se!'; below: eye detector, one dashed path, 'GAAYAB!', two grey bars, '2 patti'), 'Naapna = game badal!', follow strip; engine adapted from the popcorn film; source in films/double-slit/. ElevenLabs: generated once in the same sitting (264 chars, 2 versions, Version 1 used), credits 9,214 before, 8,950 after. First publish_video said 'Video is still processing' (not on IG after ~3 min); second worked at ~14:21 IST (4 Zapier tasks). YouTube: How's That; Studio 'Checking', Publish anyway; published ~14:25 IST."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "entanglement",
+    "title": "Delhi me UP, Mumbai me DOWN?! Entanglement",
+    "pillar": "quantum",
+    "angle": "entanglement: tum in Delhi, dost in Mumbai, each with one particle of a pair; Tum measures UP, Dost's is DOWN, always opposite; each result is random so no message travels; a meddler breaks the link, which is how quantum secure keys catch eavesdroppers (DRDO + IIT Delhi 2025)",
+    "style": "stick-explainer",
+    "sources": [
+      "https://pib.gov.in/PressReleasePage.aspx?PRID=2136702"
+    ],
+    "video_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-31_1425_howzat-entanglement.mp4",
+    "cover_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-31_1425_howzat-entanglement.jpg",
+    "permalink": "https://www.instagram.com/reel/Dhm2YnSBQ6K/",
+    "youtube_url": "https://youtube.com/shorts/-_Ue-4NHknc",
+    "note": "live run on Shrey's request ('run 6 times'), reel 5 of 6. Topic rule: quantum explainer; entanglement not covered before; tum vs dost story. Lemo-Opuscar Stick-figure Explainer (stick-explainer; last styles sketchnote, marker-paper, chalkboard): Tum (DELHI) and Dost (MUMBAI) hold particles joined by the accent link, UP / DOWN / HAMESHA ULTA, ENTANGLEMENT, an envelope crossed out on the link, random flicker always opposite, a thief breaks the link and the alarm pops, QUANTUM LOCK, follow; rig adapted from the fake-timer film; source in films/entanglement/. ElevenLabs: generated once in the same sitting (258 chars, 2 versions, Version 1 used), credits ~8,950 before, ~8,692 after (counter lagged). First publish_video said 'Video is still processing' (not on IG after ~3 min); second worked at ~14:29 IST (4 Zapier tasks). YouTube: How's That; Studio 'Checking', Publish anyway; published ~14:33 IST."
   }
 ]

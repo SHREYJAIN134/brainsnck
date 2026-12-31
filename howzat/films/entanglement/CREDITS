@@ -1,0 +1,13 @@
+"Delhi me UP, Mumbai me DOWN?! Entanglement" — Howzat Tech reel (@howzat.tech), 2026-12-31
+Style: Stick-figure Explainer (Sketch & Board), directed with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).
+The rig (skeleton, springs, joined hands, type, paper) is adapted from that style's open demo source (via ../fake-timer).
+Everything visual is drawn by code in this folder. No logos, no real people.
+
+Font (SIL Open Font License 1.1, licence text in fonts/): Jost (Indestructible Type, google/fonts).
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (free plan; credit "Voice: elevenlabs.io" in the caption).
+Caption timings: Kokoro TTS reference (Apache-2.0, voice hm_omega) aligned onto the voice with DTW (howzat/engine/align.py),
+then snapped to Bunty's pauses. Music and sounds: original, synthesised in mix.py.
+
+Facts (see ../../scripts/2026-12-31_entanglement.json): PIB, Ministry of Defence, 16 June 2025 (DRDO-IIT Delhi
+entanglement-based quantum secure communication over more than 1 km of free space). Delhi–Mumbai straight-line distance
+about 1,150 km. Always-opposite results describe one kind of entangled pair measured the same way.
