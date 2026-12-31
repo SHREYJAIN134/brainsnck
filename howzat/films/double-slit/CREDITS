@@ -1,0 +1,12 @@
+"Electron DONO darwaazon se?! Double slit" — Howzat Tech reel (@howzat.tech), 2026-12-31
+Style: Sketchnote (Sketch & Board), directed with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).
+The page engine (fineliner ink, marker, lettering, boil, paper, camera) is adapted from that style's open demo source
+(via ../popcorn); tools/skeleton.py is the demo's glyph-skeleton tool. Everything visual is drawn by code in this folder.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/): Kalam Bold (Indian Type Foundry), Patrick Hand (Patrick Wagesreiter), google/fonts.
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (free plan; credit "Voice: elevenlabs.io" in the caption).
+Caption timings: Kokoro TTS reference (Apache-2.0, voice hm_omega) aligned onto the voice with DTW (howzat/engine/align.py),
+then snapped to Bunty's pauses. Music and sounds: original, synthesised in mix.py.
+
+Facts (see ../../scripts/2026-12-31_double-slit.json): Wikipedia, "Double-slit experiment" (single electrons build up the
+pattern; which-slit detection removes it; Merli, Missiroli and Pozzi 1974). The stripes and bars are illustrations.

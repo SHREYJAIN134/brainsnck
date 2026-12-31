@@ -1,0 +1,171 @@
+{
+ "lines": [
+  {
+   "i": 0,
+   "s": 0.1,
+   "e": 3.598
+  },
+  {
+   "i": 1,
+   "s": 3.598,
+   "e": 6.33
+  },
+  {
+   "i": 2,
+   "s": 6.33,
+   "e": 8.759
+  },
+  {
+   "i": 3,
+   "s": 8.759,
+   "e": 10.78
+  },
+  {
+   "i": 4,
+   "s": 10.78,
+   "e": 13.577
+  },
+  {
+   "i": 5,
+   "s": 13.577,
+   "e": 15.572
+  },
+  {
+   "i": 6,
+   "s": 15.572,
+   "e": 18.29
+  }
+ ],
+ "chunks": [
+  {
+   "s": 0.1,
+   "e": 1.354,
+   "text": "Do darwaaze,",
+   "kw": "darwaaze",
+   "col": "y",
+   "line": 0
+  },
+  {
+   "s": 1.354,
+   "e": 2.491,
+   "text": "ek electron...",
+   "kw": "electron",
+   "col": "y",
+   "line": 0
+  },
+  {
+   "s": 2.491,
+   "e": 3.598,
+   "text": "kis se niklega?",
+   "kw": "niklega",
+   "col": "y",
+   "line": 0
+  },
+  {
+   "s": 3.598,
+   "e": 4.806,
+   "text": "Ek-ek karke bhejo...",
+   "kw": "Ek-ek",
+   "col": "y",
+   "line": 1
+  },
+  {
+   "s": 4.806,
+   "e": 6.33,
+   "text": "screen pe dhaariyan!",
+   "kw": "dhaariyan",
+   "col": "g",
+   "line": 1
+  },
+  {
+   "s": 6.33,
+   "e": 7.54,
+   "text": "Matlab wave ban ke",
+   "kw": "wave",
+   "col": "y",
+   "line": 2
+  },
+  {
+   "s": 7.54,
+   "e": 8.759,
+   "text": "DONO se guzra.",
+   "kw": "DONO",
+   "col": "r",
+   "line": 2
+  },
+  {
+   "s": 8.759,
+   "e": 9.933,
+   "text": "Ab detector lagao,",
+   "kw": "detector",
+   "col": "y",
+   "line": 3
+  },
+  {
+   "s": 9.933,
+   "e": 10.78,
+   "text": "kis se gaya...",
+   "kw": "gaya",
+   "col": "y",
+   "line": 3
+  },
+  {
+   "s": 10.78,
+   "e": 12.086,
+   "text": "dhaariyan gaayab!",
+   "kw": "gaayab",
+   "col": "r",
+   "line": 4
+  },
+  {
+   "s": 12.086,
+   "e": 13.577,
+   "text": "Sirf do patti.",
+   "kw": "patti",
+   "col": "y",
+   "line": 4
+  },
+  {
+   "s": 13.577,
+   "e": 14.46,
+   "text": "Naapna hi game",
+   "kw": "Naapna",
+   "col": "y",
+   "line": 5
+  },
+  {
+   "s": 14.46,
+   "e": 15.572,
+   "text": "badal deta hai.",
+   "kw": "badal",
+   "col": "g",
+   "line": 5
+  },
+  {
+   "s": 15.572,
+   "e": 16.12,
+   "text": "Quantum ke",
+   "kw": "Quantum",
+   "col": "y",
+   "line": 6
+  },
+  {
+   "s": 16.12,
+   "e": 17.3,
+   "text": "aise raaz...",
+   "kw": "raaz",
+   "col": "y",
+   "line": 6
+  },
+  {
+   "s": 17.3,
+   "e": 18.29,
+   "text": "follow karo!",
+   "kw": "follow",
+   "col": "g",
+   "line": 6
+  }
+ ],
+ "dur": 18.29,
+ "lead": 0.0
+}
