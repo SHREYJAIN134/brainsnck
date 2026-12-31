@@ -775,5 +775,21 @@
     "permalink": "https://www.instagram.com/reel/DhmxjO6hBps/",
     "youtube_url": "https://youtube.com/shorts/uLu6ZW5UdPY",
     "note": "live run on Shrey's request in this session ('run 6 times' = 6 quantum reels now, one after another; this is reel 1 of 6). The 2026-12-30 scheduled run fired 02:54 IST on 2026-12-31 and found Chrome offline (no retry could be created from a scheduled run). No reels logged 2026-12-23 to 2026-12-30. Views refresh: tunnelling 610 (~8 days), fake-timer 204, recharge-28 156, popcorn 1,242. Topic rule: quantum explainer, one idea per reel; superposition not covered before. Lemo-Opuscar Tablet Sketch Explainer (ipad-sketch; last styles whiteboard, stick-explainer, chalkboard): one pencil page, a coin drawn as four poses on its arc (the last pose already 'H' in light pencil = decided all along), the qubit as two overlapping colour blocks (0 mustard, 1 teal) = MIX, a magnifier and the 1-block erased and the 0-block re-registered whole ('0 ya 1', 50:50 swatches), a chip full of tiny mixes, SUPERPOSITION written at the top, follow capsule ticked; engine adapted from the shrinkflation film; source in films/superposition/. ElevenLabs: shreystudyonly@gmail.com already signed in (settings email checked), Bunty already selected, Eleven v4; all 6 voices generated in one sitting, each once (this one 250 chars, 2 versions, charged once; Version 1 used); credits 10,000 before the 6 (new monthly cycle), 9,750 after this one. Hosted on the media branch (raw branch URL first gave 404 from cache for ~1 min, then 200). First publish_video said 'Video is still processing' (not on IG after ~3 min); second worked at ~13:48 IST (4 Zapier tasks). YouTube: switched The all rounders -> How's That; Studio still 'Checking', clicked Publish anyway; published ~13:55 IST."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "uncertainty",
+    "title": "Hawk-Eye kar leta hai... electron pe NAHI?! Uncertainty",
+    "pillar": "quantum",
+    "angle": "uncertainty principle: Hawk-Eye measures a ball's position and speed together; for an electron both can't be sharp at once (Δx·Δp ≥ ħ/2), a rule of nature, not a machine error; a heavy ball's blur is too small to see",
+    "style": "chalkboard",
+    "sources": [
+      "https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle"
+    ],
+    "video_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-31_1359_howzat-uncertainty.mp4",
+    "cover_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-31_1359_howzat-uncertainty.jpg",
+    "permalink": "https://www.instagram.com/reel/DhmzZ3YB_D6/",
+    "youtube_url": "https://youtube.com/shorts/y2ZT9llQRxY",
+    "note": "live run on Shrey's request ('run 6 times'), reel 2 of 6. Topic rule: quantum explainer; uncertainty not covered before; cricket Hawk-Eye hook (the DRS reels were winners). Lemo-Opuscar Chalkboard (chalkboard; last styles ipad-sketch, whiteboard, stick-explainer): HAWK-EYE ball + dotted path + JAGAH/SPEED ticks, electron + orange NAHI!, a sharp JAGAH bump vs a wide smeared SPEED bump across the seam, 'MACHINE KI GALTI?' wiped and rewritten in orange 'NATURE KA RULE!', HEISENBERG + Δx·Δp ≥ ħ/2 boxed + orange UNCERTAINTY PRINCIPLE!, a heavy ball 'FARAK ~ 0', classroom pull-back, FOLLOW ticked; engine adapted from the recharge-28 film; source in films/uncertainty/. ElevenLabs: generated once in the same sitting as reel 1 (267 chars, 2 versions, Version 1 used), credits 9,750 before, 9,483 after. Both publish_video calls said 'Video is still processing' (not on IG after ~3 min each); raw fallback: POST /media (REELS, container), sleep ~4 min, POST /media_publish worked at ~14:05 IST (4 Zapier tasks for the two publish_video calls; the raw requests reported 0 billing tasks). YouTube: still on How's That; Studio 'Checking', Publish anyway; published ~14:08 IST."
   }
 ]

@@ -1203,5 +1203,16 @@
     "why": "quantum series (Shrey's topic rule 2026-12-22): mass 2 (everyone has tossed a coin) + story 1 (decided vs truly mixed) + stakes 1 (quantum computers) + fresh 0 + foundation idea for the series; not yet in log.json",
     "status": "posted",
     "permalink": "https://www.instagram.com/reel/DhmxjO6hBps/"
+  },
+  {
+    "n": 123,
+    "topic": "Electron ki jagah aur speed ek saath kyun nahi? (uncertainty principle)",
+    "hook": "Hawk-Eye ball ki jagah aur speed dono naapta hai... electron ki? NAHI!",
+    "pillar": "quantum",
+    "angle": "uncertainty principle: Hawk-Eye measures a ball's position and speed together; for an electron both can't be sharp at once (Δx·Δp ≥ ħ/2), a rule of nature, not a machine error; a heavy ball's blur is too small to see",
+    "score": 5,
+    "why": "quantum series: mass 2 (cricket + Hawk-Eye, DRS reels were winners) + story 1 (machine vs nature) + stakes 1 + fresh 0; not yet in log.json",
+    "status": "posted",
+    "permalink": "https://www.instagram.com/reel/DhmzZ3YB_D6/"
   }
 ]

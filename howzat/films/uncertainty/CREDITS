@@ -1,0 +1,15 @@
+"Hawk-Eye kar leta hai... electron pe NAHI?! Uncertainty" — Howzat Tech reel (@howzat.tech), 2026-12-31
+Style: Chalkboard (Sketch & Board), directed with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).
+The board engine (chalk strokes, single-line lettering, the one wipe, room, camera, post pass) is adapted from that style's
+open demo source (via ../recharge-28). Everything visual is drawn by code in this folder. No logos, no real people.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/): Kalam Bold (Indian Type Foundry, google/fonts) for the
+subtitles; EMS Readability (single-line, from the hersheytext npm package) for the board lettering. Δ, ≥ and ħ are drawn
+as chalk strokes (the single-line font has no such glyphs).
+
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (free plan; credit "Voice: elevenlabs.io" in the caption).
+Caption timings: Kokoro TTS reference (Apache-2.0, voice hm_omega) aligned onto the voice with DTW (howzat/engine/align.py),
+then snapped to Bunty's pauses. Music and chalk sounds: original, synthesised in mix.py.
+
+Facts (see ../../scripts/2026-12-31_uncertainty.json): OpenStax University Physics vol. 3, 7.2 (Δx·Δp ≥ ħ/2; a property of
+waves, not a flaw of instruments). The bumps are an illustration of a sharp vs a spread distribution, not measured data.
