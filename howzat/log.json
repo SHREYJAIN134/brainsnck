@@ -791,5 +791,21 @@
     "permalink": "https://www.instagram.com/reel/DhmzZ3YB_D6/",
     "youtube_url": "https://youtube.com/shorts/y2ZT9llQRxY",
     "note": "live run on Shrey's request ('run 6 times'), reel 2 of 6. Topic rule: quantum explainer; uncertainty not covered before; cricket Hawk-Eye hook (the DRS reels were winners). Lemo-Opuscar Chalkboard (chalkboard; last styles ipad-sketch, whiteboard, stick-explainer): HAWK-EYE ball + dotted path + JAGAH/SPEED ticks, electron + orange NAHI!, a sharp JAGAH bump vs a wide smeared SPEED bump across the seam, 'MACHINE KI GALTI?' wiped and rewritten in orange 'NATURE KA RULE!', HEISENBERG + Δx·Δp ≥ ħ/2 boxed + orange UNCERTAINTY PRINCIPLE!, a heavy ball 'FARAK ~ 0', classroom pull-back, FOLLOW ticked; engine adapted from the recharge-28 film; source in films/uncertainty/. ElevenLabs: generated once in the same sitting as reel 1 (267 chars, 2 versions, Version 1 used), credits 9,750 before, 9,483 after. Both publish_video calls said 'Video is still processing' (not on IG after ~3 min each); raw fallback: POST /media (REELS, container), sleep ~4 min, POST /media_publish worked at ~14:05 IST (4 Zapier tasks for the two publish_video calls; the raw requests reported 0 billing tasks). YouTube: still on How's That; Studio 'Checking', Publish anyway; published ~14:08 IST."
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "photon",
+    "title": "Tez laal roshni FAIL... halki neeli PASS?! Photon",
+    "pillar": "quantum",
+    "angle": "photoelectric effect: bright red light frees no electrons from a metal, faint blue light does; light comes in packets (photons) and a blue photon carries more energy (~2.7 eV vs ~1.9 eV, sodium needs ~2.3); Einstein's Nobel; solar panels",
+    "style": "marker-paper",
+    "sources": [
+      "https://www.nobelprize.org/stories/photoelectric-effect/"
+    ],
+    "video_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-31_1408_howzat-photon.mp4",
+    "cover_url": "https://raw.githubusercontent.com/SHREYJAIN134/brainsnck/media/videos/2026-12-31_1408_howzat-photon.jpg",
+    "permalink": "https://www.instagram.com/reel/Dhm0Vx_BtKR/",
+    "youtube_url": "https://youtube.com/shorts/UAdTDwBes88",
+    "note": "live run on Shrey's request ('run 6 times'), reel 3 of 6. Topic rule: quantum explainer; photons / photoelectric effect not covered before. Lemo-Opuscar Marker on Paper (marker-paper; last styles chalkboard, ipad-sketch, whiteboard): 4 sheets with peels; red marker = red light (thick beams, ✗ 0), blue = blue light (one thin beam, FATAAK!), packets = PHOTON, energy bars 1.9/2.7 eV vs a dashed ~2.3 line, NOBEL 1921 medal (no face), solar panel + bulb; engine adapted from the free-delivery film; source in films/photon/. ElevenLabs: generated once in the same sitting (269 chars, 2 versions, Version 1 used), credits 9,483 before, 9,214 after. First publish_video said 'Video is still processing' (not on IG after ~3 min); second worked at ~14:13 IST (4 Zapier tasks). YouTube: How's That; Studio 'Checking', Publish anyway; published ~14:16 IST."
   }
 ]

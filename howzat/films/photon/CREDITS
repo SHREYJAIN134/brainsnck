@@ -1,0 +1,14 @@
+"Tez laal roshni FAIL... halki neeli PASS?! Photon" — Howzat Tech reel (@howzat.tech), 2026-12-31
+Style: Marker on Paper (Sketch & Board), directed with the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar).
+The paper engine (marker brush, ink, paper, peel, camera, element timeline) is adapted from that style's open demo source
+(via ../free-delivery); tools/skeleton.py is the demo's glyph-skeleton tool. Everything visual is drawn by code here.
+No logos, no brands, no real people (Einstein appears only as a written name and a plain medal).
+
+Fonts (SIL Open Font License 1.1, licence text in fonts/): Kalam Bold and Regular (Indian Type Foundry, google/fonts).
+Voice: ElevenLabs, voice "Bunty – Punchy, Crisp and Reel King", model Eleven v4 (free plan; credit "Voice: elevenlabs.io" in the caption).
+Caption timings: Kokoro TTS reference (Apache-2.0, voice hm_omega) aligned onto the voice with DTW (howzat/engine/align.py),
+then snapped to Bunty's pauses. Music and sounds: original, synthesised in mix.py.
+
+Facts (see ../../scripts/2026-12-31_photon.json): Nobel Prize, "The photoelectric effect" (light in packets; colour, not
+intensity, sets each electron's energy; Einstein 1905, Nobel 1921; solar cells, camera sensors). Photon energies are
+E = 1240 eV·nm / λ: red ~650 nm ≈ 1.9 eV, blue ~450 nm ≈ 2.7 eV; sodium's work function ≈ 2.3 eV (textbook value).
