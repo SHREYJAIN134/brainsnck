@@ -127,6 +127,9 @@ karo!". In `topics.json`, topics outside these two pillars are out of the niche:
      about half the money-trick winners. No reels 2026-12-23 to 12-30 (Chrome offline on the runs). On Shrey's live request
      ('run 6 times') six quantum reels went up the same day, one style each: superposition (coin), uncertainty (Hawk-Eye),
      photon (red vs blue light), double slit, entanglement (Delhi vs Mumbai), quantum lock (bank encryption). Compare at 48 h.
+   - 2027-01-01 (~27 h, early): of the six 2026-12-31 quantum reels, only double-slit took off (1,186: a "kis se niklega?"
+     mystery + "naapna hi game badal deta hai" twist); the other five sit at 120–163. Tunnelling 611. Next pick: the
+     observer/paradox angle (quantum Zeno, 'nazar' hook; script ready in scripts/2027-01-01_zeno.json, not posted yet).
    - Not the reason: length, posting time, look and voice were the same for all of them.
    - So: mass Indian passion (cricket, trains, paisa, phone/WhatsApp life) + conflict (villain, scam, cheat,
      controversy, unfair system, or a true mini story with a character) + the viewer's own stakes (paise,

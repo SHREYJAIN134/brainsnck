@@ -1258,5 +1258,15 @@
     "why": "quantum series: mass 2 (everyone's bank app) + story 2 (a coming threat and the fix) + stakes 2 (your money's lock) + fresh 0; not yet in log.json",
     "status": "posted",
     "permalink": "https://www.instagram.com/reel/Dhm3Pm2BxmZ/"
+  },
+  {
+    "n": 128,
+    "topic": "Dekhne se atoms ruk jaate hain? (quantum Zeno effect)",
+    "hook": "Nazar lagna andhvishwas hai... par atoms ko DEKHO, toh ruk jaate hain!",
+    "pillar": "quantum",
+    "angle": "quantum Zeno effect: frequent measurement stops a quantum system from changing; Cornell 2015: ultracold rubidium atoms in a laser lattice stopped tunnelling (hopping) when watched with a brighter imaging laser; each measurement resets them to the start; named by Misra and Sudarshan 1977",
+    "score": 4,
+    "why": "mass hook (nazar lagna, everyone knows it) + paradox/observer twist like double-slit (the only quantum reel over 1,000 early) + a true lab case; no viewer stakes",
+    "note": "2027-01-01: picked, script ready in scripts/2027-01-01_zeno.json (Chalkboard planned, 270 chars); voice not made: Shrey's computer/Chrome went offline mid-run, nothing posted"
   }
 ]
